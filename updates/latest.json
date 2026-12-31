@@ -1,8 +1,8 @@
 {
-  "version": "1.11.0",
-  "file": "games-1.11.0.pack",
-  "sha256": "9c277643101014729e8491060f69796a932fce91787cf7a14b0f84d3a1b8bb43",
-  "size": 646050,
+  "version": "1.12.0",
+  "file": "games-1.12.0.pack",
+  "sha256": "e7b25d543c56351e112ac02cfd8af8f6404cc66b8105df80005e49588e08f7de",
+  "size": 658541,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: BRAMBLE JUNGLE! BIGGER HALL"
+  "notes": "BLOCK DROP: ATTACK AND PUZZLE MODES!"
 }

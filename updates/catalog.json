@@ -1,11 +1,11 @@
 {
- "version": "1.11.0",
+ "version": "1.12.0",
  "minRuntime": "1.3.0",
- "notes": "NEW GAME: BRAMBLE JUNGLE! BIGGER HALL",
+ "notes": "BLOCK DROP: ATTACK AND PUZZLE MODES!",
  "core": {
-  "file": "parts/core-d2cc593866.pack",
-  "sha256": "d2cc5938664e46f6e086bed77a7c2e9531db5944ae1701a448a56caa384c1181",
-  "size": 196408
+  "file": "parts/core-069153cd04.pack",
+  "sha256": "069153cd0448342114bb8ecb93adc2c90b8c40f8570a8f296a4f85c8b0bc6c33",
+  "size": 196554
  },
  "games": {
   "kart": {
@@ -19,9 +19,9 @@
    "size": 38398
   },
   "blocks": {
-   "file": "parts/blocks-5816c19914.pack",
-   "sha256": "5816c19914344d17522efdc720225cc8b0d8c33781d4ed682a06a776170cf2f1",
-   "size": 19418
+   "file": "parts/blocks-91cc78639f.pack",
+   "sha256": "91cc78639f015726c69eed0dabf4c64f21bd5e8ce8be3944098c7415231bb63d",
+   "size": 30858
   },
   "snake": {
    "file": "parts/snake-6d74517aa8.pack",

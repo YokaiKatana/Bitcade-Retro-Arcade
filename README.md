@@ -10,7 +10,7 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 | --- | --- |
 | Robo Dash | Pixel Kart Run (track builder and racer) |
 | Dust Up | Nebula Run |
-| Jelly Invasion | Block Drop |
+| Jelly Invasion | Block Drop (original, attack and puzzle) |
 | Mind the Duck | Cable Snake |
 | | Brick Buster |
 | | Rock Drift |
