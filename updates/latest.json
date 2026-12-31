@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "file": "games-1.10.0.pack",
-  "sha256": "f56977e4879db228f0c14b8a6280b9cc12fbb49a27db90d1798601a5367fcaf6",
-  "size": 640261,
+  "version": "1.11.0",
+  "file": "games-1.11.0.pack",
+  "sha256": "9c277643101014729e8491060f69796a932fce91787cf7a14b0f84d3a1b8bb43",
+  "size": 646050,
   "minRuntime": "1.0.0",
-  "notes": "PICK YOUR GAMES! GET THE NEW INSTALLER"
+  "notes": "NEW GAME: BRAMBLE JUNGLE! BIGGER HALL"
 }

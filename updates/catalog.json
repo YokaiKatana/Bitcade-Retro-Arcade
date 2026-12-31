@@ -1,11 +1,11 @@
 {
- "version": "1.10.0",
+ "version": "1.11.0",
  "minRuntime": "1.3.0",
- "notes": "PICK YOUR GAMES! GET THE NEW INSTALLER",
+ "notes": "NEW GAME: BRAMBLE JUNGLE! BIGGER HALL",
  "core": {
-  "file": "parts/core-8ddf3ac757.pack",
-  "sha256": "8ddf3ac7575112b9aefa177d3dbfc9173ce22831a4678ecd25cf596e8e1d73fc",
-  "size": 194405
+  "file": "parts/core-d2cc593866.pack",
+  "sha256": "d2cc5938664e46f6e086bed77a7c2e9531db5944ae1701a448a56caa384c1181",
+  "size": 196408
  },
  "games": {
   "kart": {
@@ -83,15 +83,20 @@
    "sha256": "4fb090b55ed2e85b30e7b76a2884f3c64a132719e2d82b9f3cd55317de6d2bee",
    "size": 12701
   },
+  "jungle": {
+   "file": "parts/jungle-4b573c8557.pack",
+   "sha256": "4b573c85578be779caf1ea0e3ffe8d8b8545e9079c2720f63707961fe057aa1e",
+   "size": 31187
+  },
   "bramble": {
-   "file": "parts/bramble-98857aeb82.pack",
-   "sha256": "98857aeb82b8571068d6c3cd7612632870bfa8320a569c4022b567824e1dd3f4",
-   "size": 27645
+   "file": "parts/bramble-812f7aa9c8.pack",
+   "sha256": "812f7aa9c8c3406b619085a569d40848fbaa70c7f3fe86c3702b61d6dfeaf1f5",
+   "size": 31143
   },
   "moonfrog": {
-   "file": "parts/moonfrog-789cf71b62.pack",
-   "sha256": "789cf71b6230ce0bb1d2e2a7dca30d9dca97cfc1a147e43a0b69faddbb8d7d7b",
-   "size": 19968
+   "file": "parts/moonfrog-0b0e8867b7.pack",
+   "sha256": "0b0e8867b72af7a106b90bd14157542fdc1517a3a665521aca6c4bce37bac391",
+   "size": 21101
   },
   "bomb": {
    "file": "parts/bomb-f1ea4a75f0.pack",
