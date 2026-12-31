@@ -2,6 +2,7 @@
 """Build the .deb. Usage: build_deb.py <electron dist folder> <output folder>"""
 import json, os, pathlib, shutil, subprocess, sys, tempfile
 from PIL import Image
+from pieces import cut, app, STARTERS
 root = pathlib.Path(__file__).resolve().parent.parent
 dist, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 version = json.loads((root / "desktop/package.json").read_text())["version"]
@@ -14,7 +15,12 @@ shutil.copytree(dist, opt)
 for f in (opt / "locales").iterdir():
     if f.stem not in ("en-GB", "en-US"): f.unlink()
 shutil.copytree(root / "desktop", opt / "resources/app")
-shutil.copytree(root / "app", opt / "resources/games")
+lib = opt / "resources/library"; pack_version, core, parts, files = cut()
+def lay(sha, names):
+    for f in names: q = lib / "pieces" / sha / f; q.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(app / f, q)
+lay(core[1], files[""])
+for i in STARTERS: lay(parts[i][1], files[i])
+(lib / "set.json").write_text(json.dumps({"version": pack_version, "core": core[1], "games": {i: parts[i][1] for i in STARTERS}}))
 def write(path, text, mode=0o644):
     p = t / path; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text); p.chmod(mode)
 write(f"usr/share/applications/{name}.desktop", f"""[Desktop Entry]
@@ -45,8 +51,8 @@ Maintainer: YokaiKatana <98910589+YokaiKatana@users.noreply.github.com>
 Homepage: https://github.com/YokaiKatana/Bitcade-Retro-Arcade
 Depends: libgtk-3-0t64 | libgtk-3-0, libnss3, libasound2t64 | libasound2, libgbm1, libdrm2, libxkbcommon0, libatspi2.0-0t64 | libatspi2.0-0, libcups2t64 | libcups2
 Description: A little arcade of 8-bit and 16-bit pixel games
- Fourteen games in one arcade room, for keyboard, mouse or game pad.
- New games can be fetched from the Settings screen without reinstalling.
+ Five games on a wall of televisions, for keyboard, mouse or game pad.
+ Switch on the ones you like from the shop. Each is a tiny download.
 """)
 for p in t.rglob("*"):
     if not p.is_symlink(): p.chmod(0o755 if p.is_dir() or os.access(p, os.X_OK) else 0o644)

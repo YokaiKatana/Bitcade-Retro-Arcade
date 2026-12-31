@@ -1,0 +1,277 @@
+{
+ "version": "1.10.0",
+ "minRuntime": "1.3.0",
+ "notes": "PICK YOUR GAMES! GET THE NEW INSTALLER",
+ "core": {
+  "file": "parts/core-8ddf3ac757.pack",
+  "sha256": "8ddf3ac7575112b9aefa177d3dbfc9173ce22831a4678ecd25cf596e8e1d73fc",
+  "size": 194405
+ },
+ "games": {
+  "kart": {
+   "file": "parts/kart-00b895cfba.pack",
+   "sha256": "00b895cfba3f218ef961ffd9aa5c42ee467096c75fb0eb4ec3e7a0345ead8790",
+   "size": 120071
+  },
+  "nebula": {
+   "file": "parts/nebula-8a4cf33b35.pack",
+   "sha256": "8a4cf33b359fd4c9d08afd897d6a21c45f616206110c84ff46baeb9972e70d8d",
+   "size": 38398
+  },
+  "blocks": {
+   "file": "parts/blocks-5816c19914.pack",
+   "sha256": "5816c19914344d17522efdc720225cc8b0d8c33781d4ed682a06a776170cf2f1",
+   "size": 19418
+  },
+  "snake": {
+   "file": "parts/snake-6d74517aa8.pack",
+   "sha256": "6d74517aa8aff98d8562afc38d00fad8ee2f47ef3276247eecaf6220520b659b",
+   "size": 7329
+  },
+  "bricks": {
+   "file": "parts/bricks-e8fd7f3984.pack",
+   "sha256": "e8fd7f398408bb0d3dc2ffe3e0cb548bdaafde276100a4374f92ee9e70193300",
+   "size": 7927
+  },
+  "robo": {
+   "file": "parts/robo-a706b3575a.pack",
+   "sha256": "a706b3575af3f7246d0495717544d0b80434506c0ae0394095145c248f608d71",
+   "size": 6984
+  },
+  "dust": {
+   "file": "parts/dust-1842e036e3.pack",
+   "sha256": "1842e036e3681f19dd3171393c01baca3f972d9302d30831690a1e3853b1d484",
+   "size": 6881
+  },
+  "jelly": {
+   "file": "parts/jelly-72e838bd7f.pack",
+   "sha256": "72e838bd7f57385f5f424aef02987448c9e3db3f830797729657cc6e6b0e1063",
+   "size": 6869
+  },
+  "duck": {
+   "file": "parts/duck-6530cfceba.pack",
+   "sha256": "6530cfceba6b7ae7a87150c3d58bb0d5e9d78ddde00b87cdb46fa000e252c57a",
+   "size": 6954
+  },
+  "rocks": {
+   "file": "parts/rocks-c531b79499.pack",
+   "sha256": "c531b794995c1864bb61d43091ce6416aec1e41d311ad83e34067dac18fd8192",
+   "size": 7443
+  },
+  "puddle": {
+   "file": "parts/puddle-51f14115bb.pack",
+   "sha256": "51f14115bbb3521edb6817867300c9612645779e74696fc3d442b45004340065",
+   "size": 12432
+  },
+  "sunset": {
+   "file": "parts/sunset-d3e9a571f7.pack",
+   "sha256": "d3e9a571f7fc951dc2b43d3f08e6d84ac62abba60bda0adcf7ba50793349a09e",
+   "size": 11112
+  },
+  "bubble": {
+   "file": "parts/bubble-be0e41f8d6.pack",
+   "sha256": "be0e41f8d6f52d5feeacf7b7d05e55eb38e97deb748009468677b821fe894560",
+   "size": 8088
+  },
+  "tanks": {
+   "file": "parts/tanks-8661a76573.pack",
+   "sha256": "8661a76573f94437e2cbd9661390b105173b6f13867d5b856c8278eeef81ab36",
+   "size": 9905
+  },
+  "rover": {
+   "file": "parts/rover-4fb090b55e.pack",
+   "sha256": "4fb090b55ed2e85b30e7b76a2884f3c64a132719e2d82b9f3cd55317de6d2bee",
+   "size": 12701
+  },
+  "bramble": {
+   "file": "parts/bramble-98857aeb82.pack",
+   "sha256": "98857aeb82b8571068d6c3cd7612632870bfa8320a569c4022b567824e1dd3f4",
+   "size": 27645
+  },
+  "moonfrog": {
+   "file": "parts/moonfrog-789cf71b62.pack",
+   "sha256": "789cf71b6230ce0bb1d2e2a7dca30d9dca97cfc1a147e43a0b69faddbb8d7d7b",
+   "size": 19968
+  },
+  "bomb": {
+   "file": "parts/bomb-f1ea4a75f0.pack",
+   "sha256": "f1ea4a75f0e2321146c493c653c72a196b2f7cd89661d9e1b4bcac668cc6e757",
+   "size": 39329
+  },
+  "pinball": {
+   "file": "parts/pinball-39a20cdbb1.pack",
+   "sha256": "39a20cdbb1478d2490659309c8706fbd5fb2cef6d2a82d6fc37d236d7a0a857f",
+   "size": 4443
+  },
+  "fishing": {
+   "file": "parts/fishing-f6af0812c7.pack",
+   "sha256": "f6af0812c7a00107291cba644ceb87fb51edc73beb6c6e786ebeca7741023051",
+   "size": 3736
+  },
+  "mole": {
+   "file": "parts/mole-3890c6f5ba.pack",
+   "sha256": "3890c6f5ba8bad15c341d757c7e3cbe70a717ae3ff4246ffb961a2c2a459c2a6",
+   "size": 5628
+  },
+  "claw": {
+   "file": "parts/claw-1fa88fce69.pack",
+   "sha256": "1fa88fce691e9836f748de26225f45e20a70e252a49535e49dacfc4dfc69ae87",
+   "size": 3910
+  },
+  "crate": {
+   "file": "parts/crate-4e4594ad80.pack",
+   "sha256": "4e4594ad80a58d4f194aff883427e93295ad4c036330f71cbb50a733c821d32a",
+   "size": 3768
+  },
+  "golf": {
+   "file": "parts/golf-68980abea8.pack",
+   "sha256": "68980abea8a6f2c479497c35972ea349cfded5e6cec94cfe88e249aa6b1a4a57",
+   "size": 5252
+  },
+  "towers": {
+   "file": "parts/towers-2340aa4c4d.pack",
+   "sha256": "2340aa4c4da8eedb0b32ebd6485541003edccb55098771bdb8e1413561e4074c",
+   "size": 5173
+  },
+  "scrap": {
+   "file": "parts/scrap-0bed56b448.pack",
+   "sha256": "0bed56b4480eb3ac047ba4fec83367fc4dbbfea4715c6de4ef933290de46a840",
+   "size": 6351
+  },
+  "dungeon": {
+   "file": "parts/dungeon-fd9d8bd77e.pack",
+   "sha256": "fd9d8bd77ebfbdee2ae3ccb567bcf05a1d24cc26c11648020713b14418109e08",
+   "size": 8370
+  },
+  "pong": {
+   "file": "parts/pong-e1b8c225f9.pack",
+   "sha256": "e1b8c225f9e86d70bb0d456de981ad554f94859fccf03899277120a1633a1a85",
+   "size": 2246
+  },
+  "lander": {
+   "file": "parts/lander-599d944a41.pack",
+   "sha256": "599d944a4137824d0f2296c7754c3c4d7a66c2d7d0617d29a1fb06bd09c26d6d",
+   "size": 2992
+  },
+  "chopper": {
+   "file": "parts/chopper-d7e8a8b14d.pack",
+   "sha256": "d7e8a8b14d3e494df4fe59c7acb6303fe91ffcc3eea230baf3a8300de76fff30",
+   "size": 4292
+  },
+  "umbrella": {
+   "file": "parts/umbrella-605886e507.pack",
+   "sha256": "605886e507be3dfb9a0c0e36a318267f469e7ac372d9ffd967317cb256454747",
+   "size": 3028
+  },
+  "bugs": {
+   "file": "parts/bugs-7efddc1750.pack",
+   "sha256": "7efddc1750e6c2bb9af826c2ce30372fbf03f75f411ecc49e70c71d7becf0938",
+   "size": 3257
+  },
+  "trails": {
+   "file": "parts/trails-01feb3f9ea.pack",
+   "sha256": "01feb3f9ea19cae94f0f689b0dee328e6f750aca9bb53470e9d0b12382bcdc78",
+   "size": 2985
+  },
+  "sky": {
+   "file": "parts/sky-78f041ff41.pack",
+   "sha256": "78f041ff41d7f7de23dd68510c3997c8cce8f2c384e8db5a638b268f9a91dc8a",
+   "size": 2418
+  },
+  "flap": {
+   "file": "parts/flap-bdd8894038.pack",
+   "sha256": "bdd8894038741564a9dffbcfd56572bc36a6a771e7728290d43210556b392c47",
+   "size": 2407
+  },
+  "ski": {
+   "file": "parts/ski-63b70e4dcc.pack",
+   "sha256": "63b70e4dcccc90423d314cfd0cfd094f58790bba02f0e88129ae2ba05e39014e",
+   "size": 3209
+  },
+  "ladder": {
+   "file": "parts/ladder-7a5d813fbf.pack",
+   "sha256": "7a5d813fbffa78fa5e206836956ea5428aed6a72e4b37bfd1c4ce48565d49ac1",
+   "size": 3763
+  },
+  "gallery": {
+   "file": "parts/gallery-14b2cf5d44.pack",
+   "sha256": "14b2cf5d440b6375cc1a4a396d1f232d6f9271ccee36c6e64affe2a031261069",
+   "size": 3110
+  },
+  "hills": {
+   "file": "parts/hills-d85775d31b.pack",
+   "sha256": "d85775d31b18070e0c0933ca8a454871363f668b7ee4fba0dce9c3cc2fc988dc",
+   "size": 4381
+  },
+  "hockey": {
+   "file": "parts/hockey-4b71563817.pack",
+   "sha256": "4b715638172d2e8338cbb220a0cbdb9651d0de75e19189ee5381fc66bbc81aec",
+   "size": 3146
+  },
+  "eggs": {
+   "file": "parts/eggs-ee48c58853.pack",
+   "sha256": "ee48c588533fbf15643126cb5d3a810618f3e89866941fe3cdca1191ec2582ea",
+   "size": 2424
+  },
+  "bop": {
+   "file": "parts/bop-e30603ef6c.pack",
+   "sha256": "e30603ef6c9c8118af73ff6e4c732cabe82cbd511edb9bf355ea194890926193",
+   "size": 2863
+  },
+  "beat": {
+   "file": "parts/beat-8725b3a578.pack",
+   "sha256": "8725b3a578c06cf01aa232651875e1597d7f2ce14f4926d67e5c486375832ba4",
+   "size": 2769
+  },
+  "copycat": {
+   "file": "parts/copycat-70d1d81e24.pack",
+   "sha256": "70d1d81e2467242c93048539af725b6b59bcdf6434a7fc17fa361162afc0a8f7",
+   "size": 2116
+  },
+  "pairs": {
+   "file": "parts/pairs-d4329889b7.pack",
+   "sha256": "d4329889b79742a180080d72ac457b2fc18e0826f184db2a98f28ee5f640277e",
+   "size": 3221
+  },
+  "mines": {
+   "file": "parts/mines-cb0fcb53c9.pack",
+   "sha256": "cb0fcb53c9b4d3332948599afe02e19cb90dd98bb81b4a0feb3cab74af3887e1",
+   "size": 2890
+  },
+  "double": {
+   "file": "parts/double-00785215a8.pack",
+   "sha256": "00785215a8e21493e12cc4dfc32b19b913466bb60a9d2660a695e73b30f7efae",
+   "size": 2597
+  },
+  "gems": {
+   "file": "parts/gems-3e6eb0868b.pack",
+   "sha256": "3e6eb0868bc4072db417d3cc9bfab730372b942e8a769ec34ea5a29bf83dc5ff",
+   "size": 4475
+  },
+  "slime": {
+   "file": "parts/slime-f34c6ec601.pack",
+   "sha256": "f34c6ec601e80057b67e1ae7adc68f732cd107f83686e524107d412bf29d54a7",
+   "size": 4911
+  },
+  "patience": {
+   "file": "parts/patience-99fddfb465.pack",
+   "sha256": "99fddfb46588f0c83e569d6b8f01ff16ee42bb852496fc6c5c384d4cb038b1b6",
+   "size": 3952
+  },
+  "four": {
+   "file": "parts/four-fe3e9eabf0.pack",
+   "sha256": "fe3e9eabf028f7f56367c0a7ac10d85ee90727df36e2f84f06746250fb00a9cc",
+   "size": 3419
+  },
+  "flip": {
+   "file": "parts/flip-421a8bdfd7.pack",
+   "sha256": "421a8bdfd7edac27930fdff5661d2cd0877571b8f97ce25f1f1e872e31fd09e1",
+   "size": 3415
+  },
+  "pipes": {
+   "file": "parts/pipes-f5287dddf2.pack",
+   "sha256": "f5287dddf2f47a1a3999884926f80a527baec50fc21ff360ebe95872b700bbb5",
+   "size": 4020
+  }
+ }
+}

@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
-  "file": "games-1.9.0.pack",
-  "sha256": "defb942125320d1cc2737ce3b01c3a09a12252b90c81e271aa2cff42b91ceb4a",
-  "size": 496490,
+  "version": "1.10.0",
+  "file": "games-1.10.0.pack",
+  "sha256": "f56977e4879db228f0c14b8a6280b9cc12fbb49a27db90d1798601a5367fcaf6",
+  "size": 640261,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: MOON FROG! A FROG BY DAY, A PRINCE BY NIGHT. BRAMBLE HALL NOW USES BEEPER SET 2"
+  "notes": "PICK YOUR GAMES! GET THE NEW INSTALLER"
 }

@@ -51,3 +51,9 @@ Keep `lives` and `level` under those names. **`bot()` matters:** it plays the ga
 One plain text file called `<id>.js`, with a short note: what it is, how it plays, what is finished and what is a guess.
 Send code as a **plain text file, not pasted into a document**, because documents turn straight quotes into curly ones and break it.
 Every game is read through and played by robots before it goes in, and Matt has the last word.
+
+## Joining the arcade
+
+One game, one file, one download. A finished game goes in as `app/games/<id>.js`, gets a line in the `PARTS` table in
+`app/games/list.js`, and `packaging/shop.py <id>` takes its picture for the shop. Do not lean on another game's file: whoever
+plays yours may not have it.

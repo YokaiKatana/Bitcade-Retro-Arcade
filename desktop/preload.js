@@ -1,3 +1,4 @@
 "use strict";
 const { contextBridge, ipcRenderer } = require("electron"); let full = false; ipcRenderer.on("full", (e, on) => { full = !!on; });
-contextBridge.exposeInMainWorld("BitcadeHost", { full: () => ipcRenderer.send("full"), isFull: () => full, check: () => ipcRenderer.invoke("check"), fetch: () => ipcRenderer.invoke("fetch"), restart: () => ipcRenderer.send("restart"), hello: () => ipcRenderer.send("hello"), quit: () => ipcRenderer.send("quit") });
+const about = ipcRenderer.sendSync("about"); let news = null; ipcRenderer.on("progress", (e, id, f) => { if (news) news(id, f); });
+contextBridge.exposeInMainWorld("BitcadeHost", { games: { have: about.have, want: about.want, get: id => ipcRenderer.invoke("getgame", id), drop: id => ipcRenderer.invoke("dropgame", id), gotAll: () => ipcRenderer.send("gotall"), progress: fn => { news = fn; } }, full: () => ipcRenderer.send("full"), isFull: () => full, check: () => ipcRenderer.invoke("check"), fetch: () => ipcRenderer.invoke("fetch"), restart: () => ipcRenderer.send("restart"), hello: () => ipcRenderer.send("hello"), quit: () => ipcRenderer.send("quit") });
