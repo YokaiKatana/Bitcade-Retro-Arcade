@@ -1,6 +1,6 @@
 # Bitcade Retro Arcade
 
-A little arcade of 8-bit and 16-bit pixel games for Linux. Fifty-one games, one wall of televisions, no quarters needed.
+Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Fifty-one games, one wall of televisions, no quarters needed.
 
 ![The television wall](docs/wall.png)
 
@@ -18,10 +18,11 @@ A little arcade of 8-bit and 16-bit pixel games for Linux. Fifty-one games, one 
 | | Sunset Sprint |
 | | Bubble Bother |
 | Rocket Rover | Tin Can Tanks |
+| | Bomb Buddies (battles, teams and an adventure) |
 
-Another 36 are in as early demos, marked DEMO on the screen:
+Another 35 are in as early demos, marked DEMO on the screen:
 
-- **Action:** Bomb Buddies, Pinball Panic, Mole Patrol, Alley Scrap, Dungeon Moggy, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Flap Jack, Downhill Duck, Ladder Larks, Tin Can Alley, Hill Blasters, Air Hockey, Egg Panic, Bop the Mole, Beat Street
+- **Action:** Pinball Panic, Mole Patrol, Alley Scrap, Dungeon Moggy, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Flap Jack, Downhill Duck, Ladder Larks, Tin Can Alley, Hill Blasters, Air Hockey, Egg Panic, Bop the Mole, Beat Street
 - **Quieter:** Fishing Frenzy, Claw Machine, Crate Mate, Pixel Golf, Copy Cat, Picture Pairs, Mind Your Step, Double Up, Gem Jam, Slime Stack, Solitaire, Four in a Row, Flip Side, Leaky Pipes
 
 Eleven of them, and Rocket Rover, take 2 or more players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.

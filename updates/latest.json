@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "file": "games-1.5.2.pack",
-  "sha256": "99f4f48fd56be00f42272a2824abcae6cf0d170f1c8f0d8496d82b864158abb6",
-  "size": 408131,
+  "version": "1.6.0",
+  "file": "games-1.6.0.pack",
+  "sha256": "194379c74d2c019bedcb1e2d49116036a8795a9ca8efa5d39450b1ead3d02787",
+  "size": 441886,
   "minRuntime": "1.0.0",
-  "notes": "KNOCKED OUT BUDDIES THROW BOMBS FROM THE SIDE, NEBULA RUN IS FAIRER"
+  "notes": "BOMB BUDDIES, THE FULL GAME: ADVENTURE, TEAMS, EIGHT ARENAS, PETS. MEET BIT"
 }
