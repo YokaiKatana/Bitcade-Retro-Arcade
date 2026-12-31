@@ -1,8 +1,8 @@
 {
-  "version": "1.4.2",
-  "file": "games-1.4.2.pack",
-  "sha256": "21c84a7b760d1188edf3116e1e94c5dc29f20d3bce8a4483117052d3c9cb5f14",
-  "size": 371574,
+  "version": "1.5.0",
+  "file": "games-1.5.0.pack",
+  "sha256": "263c73949cf6bde3eaf81b5019e64790eae9595ba82802a4109114769fc54edf",
+  "size": 399798,
   "minRuntime": "1.0.0",
-  "notes": "THE MOUSE NO LONGER SCROLLS THE WALL BY ITSELF, UP NO LONGER FIRES IN BUBBLE BOTHER"
+  "notes": "THE BIG NEBULA RUN: SHOP, FOUR GUNS, HELPERS, SIX NEW BOSSES, SECRET STAGE"
 }
