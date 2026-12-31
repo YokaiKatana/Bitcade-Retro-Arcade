@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
-  "file": "games-1.12.0.pack",
-  "sha256": "e7b25d543c56351e112ac02cfd8af8f6404cc66b8105df80005e49588e08f7de",
-  "size": 658541,
+  "version": "1.13.0",
+  "file": "games-1.13.0.pack",
+  "sha256": "ef2df1aab8770adcca323ce4223073cfe2f210bf11eb40420e9139f5096a83a2",
+  "size": 685295,
   "minRuntime": "1.0.0",
-  "notes": "BLOCK DROP: ATTACK AND PUZZLE MODES!"
+  "notes": "NEW MENUS, AND THEMES FOR EVERY OCCASION"
 }

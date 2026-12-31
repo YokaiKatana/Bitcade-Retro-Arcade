@@ -17,13 +17,13 @@ const NICE = { FAST: ["b", "ZOOMY!"], TOUGH: ["r", "CAN'T TOUCH THIS!"], WOBBLY:
 const JUNGLE_TUNE = { bits: 8, bpm: 138, root: 55, ch: [[0, 3, 7]], bass: "................", lead: ["0.0.3.0.5.3.0...", "0.0.3.5.7-------", "a.a.7.a.c.a.7...", "5.3.5.7.0-------", "c.c.a.c.f.c.a...", "7.7.5.7.a-------", "3.5.7.5.3.2.0.2.", "0-......0-......"], kit: {} };
 const HEROES = ["BIT", "MOGGY", "ROBO"], SECRET = [["robe", "w"], ["hearth", "r"], ["cask", "y"]];
 
-window.brambleGame = part => ({ ...(part ? { id: "bramble", name: "BRAMBLE HALL", short: "HALL", bits: 8, blurb: "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", tint: ["#4858c8", "#181850", "#ffff80"], tune: TUNE, view: [116, 60],
+window.brambleGame = part => ({ ...(part ? { id: "bramble", modes: { 0: "LONG TONGUE. FITS IN WARDROBES", 1: "QUICK, WITH YARN. LIKES FIREPLACES", 2: "TOUGH, WITH SPARKS. HIDES IN BARRELS" }, name: "BRAMBLE HALL", short: "HALL", bits: 8, blurb: "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", tint: ["#4858c8", "#181850", "#ffff80"], tune: TUNE, view: [116, 60],
   how: ["ARROWS   WALK", "BUTTON   ATTACK", "X        MAP", "C        PUT DOWN", "KEEP YOUR CANDLE LIT", "KEYS OPEN THE STAIRS", "THE BEAST HAS LOST", "THREE THINGS..."] }
   : { id: "jungle", name: "BRAMBLE JUNGLE", short: "JUNGLE", bits: 8, blurb: "FIND FOUR STONES IN A JUNGLE FULL OF TEETH", tint: ["#38a838", "#105010", "#ffff80"], tune: JUNGLE_TUNE, view: [40, 20],
   how: ["ARROWS   WALK", "BUTTON   TONGUE", "X        MAP", "FIND FOUR CARVED", "STONES, THEN THE GATE", "FLOWERS DO THINGS.", "SOME ARE NICE.", "RUN FROM THE BEAST!"] }), skip: 420,
   snd: { ...ALWAYS, ...SETS[1] },
   make(o = {}) {
-    const hero = part ? Opt.val("mode", 0) : 0, HERO1 = BR.HERO[hero], demo = !!o.demo, skill = Opt.val("skill", 1), fixed = !Opt.val("map", 0), kit = { ...ALWAYS, ...SETS[Opt.val("noise", 1)] };
+    const hero = part ? o.demo ? o.mode ?? 0 : Opt.val("mode", 0) : 0, HERO1 = BR.HERO[hero] || BR.BIT, demo = !!o.demo, skill = Opt.val("skill", 1), fixed = !Opt.val("map", 0), kit = { ...ALWAYS, ...SETS[Opt.val("noise", 1)] };
     let seed = fixed ? 90210 : 1 + Math.floor(Math.random() * 1e9); const R = n => { seed = (seed * 1103515245 + 12345) % 2147483648; return Math.floor(seed / 65536) % n; }, any = l => l[Math.floor(Math.random() * l.length)], mix = l => l.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(q => q[1]);
     const S = { score: 0, over: false, t: 0, lives: part ? 4 : 5, part, hero, hp: [3, 2, 1][Opt.val("skill", 1)], shots: [], room: START, x: 160, y: 120, dx: 0, dy: 1, step: 0, candle: 100, got: [], bag: [], foes: [], fx: new Bits(), msg: null, seen: [new Set(), new Set()], safe: 60, spawn: 120, lash: null, pops: [] };
     const tell = (w, c = "y", t = 110) => { S.msg = [w, Z[c], t]; };

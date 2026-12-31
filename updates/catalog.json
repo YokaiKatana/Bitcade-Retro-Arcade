@@ -1,11 +1,11 @@
 {
- "version": "1.12.0",
+ "version": "1.13.0",
  "minRuntime": "1.3.0",
- "notes": "BLOCK DROP: ATTACK AND PUZZLE MODES!",
+ "notes": "NEW MENUS, AND THEMES FOR EVERY OCCASION",
  "core": {
-  "file": "parts/core-069153cd04.pack",
-  "sha256": "069153cd0448342114bb8ecb93adc2c90b8c40f8570a8f296a4f85c8b0bc6c33",
-  "size": 196554
+  "file": "parts/core-70e3a3ebc5.pack",
+  "sha256": "70e3a3ebc573eac61f8dfb4bc05aedced0c5cf74d46068964b51937eebf5bb9e",
+  "size": 222534
  },
  "games": {
   "kart": {
@@ -14,14 +14,14 @@
    "size": 120071
   },
   "nebula": {
-   "file": "parts/nebula-8a4cf33b35.pack",
-   "sha256": "8a4cf33b359fd4c9d08afd897d6a21c45f616206110c84ff46baeb9972e70d8d",
-   "size": 38398
+   "file": "parts/nebula-b1088b9443.pack",
+   "sha256": "b1088b944363ded425a5c238f682376b35c087e46f81a5f07000c87c8787dcc5",
+   "size": 38484
   },
   "blocks": {
-   "file": "parts/blocks-91cc78639f.pack",
-   "sha256": "91cc78639f015726c69eed0dabf4c64f21bd5e8ce8be3944098c7415231bb63d",
-   "size": 30858
+   "file": "parts/blocks-2b8a280a21.pack",
+   "sha256": "2b8a280a2127c8297c24bd6691388926432dd2380af5bd68db54c38485ecc5f8",
+   "size": 31221
   },
   "snake": {
    "file": "parts/snake-6d74517aa8.pack",
@@ -84,14 +84,14 @@
    "size": 12701
   },
   "jungle": {
-   "file": "parts/jungle-4b573c8557.pack",
-   "sha256": "4b573c85578be779caf1ea0e3ffe8d8b8545e9079c2720f63707961fe057aa1e",
-   "size": 31187
+   "file": "parts/jungle-6962f3ea03.pack",
+   "sha256": "6962f3ea0301e7a13925fd5f7f5c8a1be47ba00544c09ad114283b4e749466fc",
+   "size": 31322
   },
   "bramble": {
-   "file": "parts/bramble-812f7aa9c8.pack",
-   "sha256": "812f7aa9c8c3406b619085a569d40848fbaa70c7f3fe86c3702b61d6dfeaf1f5",
-   "size": 31143
+   "file": "parts/bramble-d56c701981.pack",
+   "sha256": "d56c701981823c5826a515202c25385f14480e72e120489e0d064117b52cb5b3",
+   "size": 31278
   },
   "moonfrog": {
    "file": "parts/moonfrog-0b0e8867b7.pack",
@@ -99,9 +99,9 @@
    "size": 21101
   },
   "bomb": {
-   "file": "parts/bomb-f1ea4a75f0.pack",
-   "sha256": "f1ea4a75f0e2321146c493c653c72a196b2f7cd89661d9e1b4bcac668cc6e757",
-   "size": 39329
+   "file": "parts/bomb-1b9ced4781.pack",
+   "sha256": "1b9ced47815cca8360bde5dcf904cf3705800f55a54ca5bdea300aaf396a8bf3",
+   "size": 39468
   },
   "pinball": {
    "file": "parts/pinball-39a20cdbb1.pack",
