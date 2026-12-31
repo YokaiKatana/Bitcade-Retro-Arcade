@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "file": "games-1.6.0.pack",
-  "sha256": "194379c74d2c019bedcb1e2d49116036a8795a9ca8efa5d39450b1ead3d02787",
-  "size": 441886,
+  "version": "1.7.0",
+  "file": "games-1.7.0.pack",
+  "sha256": "f3c7e67419ecce90cfe7ce175997ddab2bed4632d3e010910955ac74d1116ae0",
+  "size": 455035,
   "minRuntime": "1.0.0",
-  "notes": "BOMB BUDDIES, THE FULL GAME: ADVENTURE, TEAMS, EIGHT ARENAS, PETS. MEET BIT"
+  "notes": "BLOCK DROP REBUILT: T-SPINS, VERSUS, SIX WAYS TO PLAY, TEN PLACES"
 }
