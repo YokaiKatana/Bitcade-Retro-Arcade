@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "file": "games-1.1.0.pack",
-  "sha256": "d1084eb40ca00d2f6b2daa8c1a9f391ceeba8d9dfb1b1571f89aeb3b3eee6e7e",
-  "size": 302175,
+  "version": "1.2.0",
+  "file": "games-1.2.0.pack",
+  "sha256": "12cebff4c8b01ae774334845e927abff237b5943ff02578a9c24bdc3531540ac",
+  "size": 345086,
   "minRuntime": "1.0.0",
-  "notes": "18 NEW DEMOS AND A GAMES LIST"
+  "notes": "50 GAMES! MARK YOUR FAVOURITES"
 }

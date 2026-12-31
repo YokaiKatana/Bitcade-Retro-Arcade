@@ -1,6 +1,6 @@
 # Bitcade Retro Arcade
 
-A little arcade of 8-bit and 16-bit pixel games for Linux. Fourteen games, one room, no quarters needed.
+A little arcade of 8-bit and 16-bit pixel games for Linux. Fifty games, one room, no quarters needed.
 
 ![A few of the games](docs/games.png)
 
@@ -16,6 +16,15 @@ A little arcade of 8-bit and 16-bit pixel games for Linux. Fourteen games, one r
 | | Sunset Sprint |
 | | Bubble Bother |
 | | Tin Can Tanks |
+
+Another 36 are in as early demos, marked DEMO on the cabinet:
+
+- **Action:** Bomb Buddies, Pinball Panic, Mole Patrol, Alley Scrap, Dungeon Moggy, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Flap Jack, Downhill Duck, Ladder Larks, Tin Can Alley, Hill Blasters, Air Hockey, Egg Panic, Bop the Mole, Beat Street
+- **Quieter:** Fishing Frenzy, Claw Machine, Crate Mate, Pixel Golf, Copy Cat, Picture Pairs, Mind Your Step, Double Up, Gem Jam, Slime Stack, Solitaire, Four in a Row, Flip Side, Leaky Pipes
+
+Eleven of them take 2 to 4 players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.
+
+Press down in the arcade for the whole list. There, C marks a game KEEP, CHANGE or BIN, and X copies the list.
 
 ## Playing
 
