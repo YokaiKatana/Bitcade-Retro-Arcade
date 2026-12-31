@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "file": "games-1.0.0.pack",
-  "sha256": "948dfbc57e91bf1d849bc146f0ba40f5a33ac808d4b3680c5861cd3d4f46b58e",
-  "size": 238435,
+  "version": "1.1.0",
+  "file": "games-1.1.0.pack",
+  "sha256": "d1084eb40ca00d2f6b2daa8c1a9f391ceeba8d9dfb1b1571f89aeb3b3eee6e7e",
+  "size": 302175,
   "minRuntime": "1.0.0",
-  "notes": "FIRST VERSION"
+  "notes": "18 NEW DEMOS AND A GAMES LIST"
 }
