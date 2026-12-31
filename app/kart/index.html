@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Kart Run Track Builder</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:#140c28;display:grid;place-items:center;overflow:hidden}
+canvas{display:block;width:min(100vw,177.78vh);aspect-ratio:16/9;image-rendering:pixelated;outline:none;touch-action:none;user-select:none}
+#name{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;border:0;padding:0;font-size:16px}
+#live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style></head><body>
+<canvas id="screen" width="480" height="270" tabindex="0" role="img" aria-label="Track builder. Drag track pieces onto the map, then draw between their loose ends to join them up."></canvas>
+<input id="name" maxlength="16" aria-label="Course name" autocomplete="off" tabindex="-1">
+<div id="live" aria-live="polite"></div>
+<script>
+// Opened from the arcade? Then the Home key, or Select on a pad, goes back to it.
+if (/arcade/.test(location.search)) { let gone = 0, was = true; window.toArcade = () => { if (gone++) return; try { Shelf.now(); } catch { } location.href = "../index.html"; }; addEventListener("keydown", e => { if (e.code === "Home") { e.preventDefault(); toArcade(); } }); setInterval(() => { let on = false; try { for (const p of navigator.getGamepads()) if (p && p.connected && p.buttons.length > 5) on = on || !!p.buttons[p.mapping === "standard" ? 8 : p.axes.length >= 8 && p.buttons.length >= 15 ? 10 : 6]?.pressed; } catch { } if (on && !was && document.hasFocus()) toArcade(); was = on; }, 60); }
+</script><script src="art.js"></script><script src="faces.js"></script><script src="views.js"></script><script src="karts.js"></script><script src="sound.js"></script><script src="track.js"></script><script src="stuff.js"></script><script src="world.js"></script><script src="course.js"></script><script src="view3.js"></script><script src="race.js"></script><script src="builder.js"></script>
+</body></html>

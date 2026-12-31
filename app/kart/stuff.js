@@ -1,0 +1,34 @@
+"use strict";
+// Small hand-placed sprites for everything you can drop on a course.
+const canvas = (w, h) => Object.assign(document.createElement("canvas"), { width: w, height: h }), INK = "181018";
+const spr = (rows, pal) => { const c = canvas(rows[0].length, rows.length), q = c.getContext("2d"); rows.forEach((r, y) => [...r].forEach((v, x) => { if (pal[v]) { q.fillStyle = "#" + pal[v]; q.fillRect(x, y, 1, 1); } })); return c; };
+const P0 = { k: INK, g: "389028", l: "78d050", d: "206820", b: "784420", y: "f8d830", Y: "d09010", s: "b88850", w: "ffffff", W: "c8d8e8", r: "e83040", R: "981830", o: "f87818", c: "50c8f0", C: "2878c0", p: "f0b8a0", t: "383848", G: "888898", H: "606070", v: "8850d0" };
+const ART = {
+  tree: ["...kkkk...", "..kllggk..", ".kllggggk.", "kllgggggdk", "klggggggdk", "kggggggddk", ".kggggddk.", "..kkddkk..", "...kbbk...", "...kbbk...", "....kk...."],
+  palm: [".kkk..kkk.", "klggkkgglk", "kgkkgdkkgk", ".kkgkkgkk.", ".kgksbkgk.", "..kkskk.k.", "...ksk....", "...kbk....", "..ksk.....", "..kbk.....", "..kkk....."],
+  pine: ["....kk....", "...kwwk...", "..kwwggk..", "...kggk...", "..kwwgdk..", ".kwwgggdk.", "..kkggkk..", ".kwwggddk.", "kwwggggddk", ".kkkbbkkk.", "...kbbk...", "....kk...."],
+  house: ["......kkkk........", ".....krrrrk.......", "....krrRrrrkkkk...", "...krrrrRrrrkGk...", "..krrRrrrrRrrkk...", ".krrrrrRrrrrrrk...", "kRRRRRRRRRRRRRRk..", ".kwwwwwwwwwwwwk...", ".kwkkkwwwkkkwwk...", ".kwkykwwwkykwwk...", ".kwkkkwwwkkkwwk...", ".kWWWWkkkWWWWWk...", ".kWWWWkbkWWWWWk...", ".kWWWWkbkWWWWWk...", ".kkkkkkkkkkkkkk..."],
+  tower: ["......k.......", "......k.......", ".kkkkkkkkkkk..", ".kGGGGGGGGHk..", ".kGyGyGcGcHk..", ".kGyGyGcGcHk..", ".kGGGGGGGGHk..", ".kGcGyGyGyHk..", ".kGcGyGyGyHk..", ".kGGGGGGGGHk..", ".kGyGcGyGcHk..", ".kGyGcGyGcHk..", ".kGGGGGGGGHk..", ".kGcGyGcGyHk..", ".kGcGyGcGyHk..", ".kGGGGGGGGHk..", ".kGyGyGyGcHk..", ".kGyGyGyGcHk..", ".kGGGGGGGGHk..", ".kGGGkkkGGHk..", ".kHHHkykHHHk..", ".kkkkkkkkkkk.."],
+  crowd: ["..kkk...kkk...kkk.", ".kbbbk.kyyyk.kttk.", ".kpppk.kpppk.kppk.", "kckpkckrkpkrkvkpkv", "kcccccckrrrrkkvvvk", ".kccckkkrrrkkkvvk.", "kGGGGGGGGGGGGGGGGk", "kHGHGHGHGHGHGHGHGk", "kkkkkkkkkkkkkkkkkk"],
+  sign: ["kkkkkkkkkkk", "kyyyyyyyyyk", "kyykyyykyyk", "kyyykyyykyk", "kyyyykyyykk", "kyyykyyykyk", "kyykyyykyyk", "kyyyyyyyyyk", "kkkkkkkkkkk", "..kGk.kGk..", "..kkk.kkk.."],
+  box: ["kkkkkkkkk", "kcwcccrrk", "kwcyyyrrk", "kccykyrrk", "kcccyyrrk", "kccyyrrrk", "kcccrrrrk", "kccyrrrRk", "kkkkkkkkk"],
+  coin: ["..kkk..", ".kyyyk.", "kywyyYk", "kywyyYk", "kywyyYk", ".kyYYk.", "..kkk.."], coin2: ["...k...", "..kyk..", "..kyk..", "..kyk..", "..kyk..", "..kyk..", "...k..."],
+  oil: ["...kkkk....", ".kktttkkk..", "ktvtttttkk.", "kttcttttttk", ".kttttvttk.", "..kkttttkk.", "....kkkk..."],
+  puddle: ["...CCCC....", ".CCccccCC..", "CcwwccccCC.", "CccccccwccC", ".CcccccccC.", "..CCccccCC.", "....CCCC..."],
+  rock: ["...kkkk...", "..kWGGGk..", ".kWGGGGHk.", "kWGGGGHHk.", "kGGGHGGHHk", "kGGHHGGHHk", ".kHHHHHHk.", "..kkkkkk.."],
+  cow: ["..............", ".k.k..........", "kwkwkkkkkkkk..", "kpwwwwkkwwwwkk", "kppkwkkkwwkkwk", ".kkkwwkwwwkkwk", "...kwwwwwwwwk.", "...kwkkkkkwkk.", "...kwk...kwk..", "...kkk...kkk.."],
+};
+const art = {}; for (const k in ART) art[k] = spr(ART[k], P0);
+const STUFF = { box: ["ITEM BOX", "PICK UP A SILLY WEAPON"], coin: ["COIN", "DRAG TO LAY A TRAIL"], boost: ["BOOST STRIP", "WHOOSH! TURNS ITSELF TO FIT"], oil: ["OIL SLICK", "SPINS KARTS ROUND"], puddle: ["PUDDLE", "SPLASH! SLOWS YOU DOWN"], rock: ["FALLING ROCKS", "LOOK UP..."], cow: ["COW", "NO ROAD SENSE AT ALL"] };
+const SHAPES = { wide: ["WIDER", "RUB ALONG THE ROAD"], thin: ["NARROWER", "RUB ALONG THE ROAD"], up: ["RAISE THE ROAD", "RUB TO MAKE A HILL"], down: ["LOWER THE ROAD", "RUB TO FLATTEN A HILL"], bank: ["BANKING", "RUB ON A BEND TO TIP IT UP"], flat: ["TAKE BANKING OFF", "RUB TO LEVEL IT OUT"], reset: ["SMOOTH OUT", "BACK TO NORMAL ROAD"] };
+const LANDS = [["GRASS", "58b840", "389028"], ["SAND", "f0d088", "d0a058"], ["WATER", "3078d0", "80c8f8"], ["SNOW", "e8f0f8", "a8c0d8"], ["PAVING", "686880", "484860"]];
+const STAMPS = { tree: "TREE", palm: "PALM TREE", pine: "SNOWY PINE", house: "HOUSE", tower: "TOWER BLOCK", crowd: "CHEERING CROWD", sign: "BEND SIGN" };
+const LEAF = art, KPAL = { k: INK, r: "e83040", R: "981830", o: "f89030", w: "ffffff", t: "383848", b: "3868d8" };
+const KART = [["...........", ".ttt...tt..", ".ttt...tt..", "krrkkkkrrk.", "krrkoookrrk", "krrkoowkrwk", "krrkoookrrk", "kRRkkkkRRk.", ".ttt...tt..", ".ttt...tt..", "..........."],
+  ["...tt......", "..tttk.....", ".tttkrk.tt.", ".ttkrrrktt.", "..krrkkkrt.", ".krrkookrk.", "..krkoowkrk", ".ttkrkkrrwk", ".tttkrrrrrk", "..tt.ttkkk.", "......tt..."],
+  [".tttkkkttt.", ".tttrrrttt.", ".ttkRrRktt.", "...krrrk...", "...kkkkk...", "...koook...", "...koook...", ".ttkowokttt", ".ttkrrrkttt", ".ttkrwrkttt", "...kkkkk..."]];
+const SIGNS = { over: ["...ww...", "...ww...", "yyyyyyyy", "yyyyyyyy", "kkkkkkkk", "...ww...", "...ww...", "...ww..."], under: ["...ww...", "...ww...", "...ww...", "yy.ww.yy", "yy.ww.yy", "...ww...", "...ww...", "...ww..."], cross: ["...ww...", "...ww...", "...ww...", "wwwrrwww", "wwwrrwww", "...ww...", "...ww...", "...ww..."], swap: ["..y.....", ".yyyyyy.", "..y.....", "........", "........", ".....w..", ".wwwwww.", ".....w.."],
+  track: ["..wwww..", ".wGGGGw.", "wGwwwwGw", "wGw..wGw", "wGw..wGw", "wGwwwwGw", ".wGGGGw.", "..wwww.."], items: ["..yyyy..", ".ywyyyY.", "ywyyyyyY", "ywyyyyyY", "ywyyyyyY", "ywyyyyyY", ".yyyyYY.", "..YYYY.."], scene: ["...ll...", "..llgg..", ".llgggg.", "llgggggd", ".gggggd.", "..ggdd..", "...bb...", "...bb..."], course: ["wwwwww..", "wGGGGww.", "wwwwwwww", "wGGGGGGw", "wwwwwwww", "wGGGGGGw", "wwwwwwww", "wwwwwwww"],
+  bank: ["......ww", ".....www", "....ww.w", "...ww..w", "..ww...w", ".ww....w", "ww.....w", "wwwwwwww"], flat: ["........", "...ww...", "...ww...", ".wwwwww.", "..wwww..", "...ww...", "wwwwwwww", "wwwwwwww"],
+  wide: ["........", ".w....w.", "ww....ww", "wwwwwwww", "wwwwwwww", "ww....ww", ".w....w.", "........"], thin: ["........", "w......w", "ww....ww", "wwwkkwww", "wwwkkwww", "ww....ww", "w......w", "........"], up: ["...ww...", "..wwww..", ".wwwwww.", "wwwwwwww", "...ww...", "...ww...", "...ww...", "...ww..."], down: ["...ww...", "...ww...", "...ww...", "...ww...", "wwwwwwww", ".wwwwww.", "..wwww..", "...ww..."], reset: ["........", "........", "wwwwwwww", "wwwwwwww", "........", "wwwwwwww", "wwwwwwww", "........"], turn: [".yyyyy..", "yy...yy.", "y.....y.", "y....yyy", "y.....y.", "yy......", ".yyyyy..", "........"], hand: ["kk......", "kwk.....", "kwwk....", "kwwwk...", "kwwwwk..", "kwwwwwk.", "kwwkkkk.", "kkk....."], bin: [".wwwwww.", "wwwwwwww", ".w.ww.w.", ".w.ww.w.", ".w.ww.w.", ".w.ww.w.", ".wwwwww.", "........"] };
+const signs = {}; for (const k in SIGNS) signs[k] = spr(SIGNS[k], P0);

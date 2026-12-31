@@ -1,0 +1,55 @@
+"use strict";
+// Turns whatever is in the builder into something you can drive: road with heights, ground, scenery and a route.
+const Course = (() => {
+  const K = 8, LIFT = 46, HILL = 26, ROOF = -38, CELL = 96; // one builder pixel is 8 race units
+  const DEEP = 2, HOLE = 5, PIT = 6, WADE = 7, FOAM = 8;
+  const edge = (n, t) => n.z + n.tilt * t + Math.abs(n.tilt) * (n.half + 20); // height of the road, t across it
+  function build() {
+    const lap = world.lap, gwT = gw(), ghT = gh(), WX = S.cols * SW * K, WY = S.rows * SH * K, lanes = [], nodes = [];
+    for (const l of world.lanes) { if (l.ghost) continue; const d = lap.dirs[l.key] || (l.piece?.t === "finish" && S.mode === "race" ? 1 : 0), src = d < 0 ? [...l.steps].reverse() : l.steps, L = { key: l.key, dir: d, nodes: [], from: l.ports[d < 0 ? 1 : 0], to: l.ports[d < 0 ? 0 : 1], join: !!l.join, type: l.piece?.t || "", src: l };
+      for (let i = 0; i < src.length; i += 2) { const q = src[i], a = q.a + (d < 0 ? Math.PI : 0), h = q.hill || 0; L.nodes.push({ id: nodes.length, L, i: L.nodes.length, x: q.x * K, y: q.y * K, z: h * HILL + (q.z - h) * LIFT, half: HALF * q.w * K, k: q.k, a, c: Math.cos(a), s: Math.sin(a), next: [], prev: [], b: (q.b || 0) * (d < 0 ? -1 : 1), tilt: 0, rem: Infinity, wet: 0, thin: 0 }); nodes.push(L.nodes[L.nodes.length - 1]); }
+      lanes.push(L); }
+    // join everything up in driving order
+    const into = new Map(); for (const L of lanes) if (L.dir) { if (!into.has(L.from)) into.set(L.from, []); into.get(L.from).push(L); }
+    for (const L of lanes) { const N = L.nodes; N.forEach((n, i) => { const p = N[Math.max(0, i - 1)], q = N[Math.min(N.length - 1, i + 1)], len = Math.hypot(q.x - p.x, q.y - p.y) || 1; n.slope = (q.z - p.z) / len; if (i + 1 < N.length) n.next.push(N[i + 1]); }); if (L.dir && L.type !== "finish") for (const M of into.get(L.to) || []) if (M.join !== L.join) N[N.length - 1].next.push(M.nodes[0]); }
+    const race = S.mode === "race", lineLane = lanes.find(L => L.type === (race ? "finish" : "start")), startLane = lanes.find(L => L.type === "start"), goal = lineLane.nodes[race ? 24 : Math.min(lineLane.nodes.length - 1, 24)], line = startLane.nodes[24];
+    const back = new Map(); for (const n of nodes) for (const m of n.next) { if (!back.has(m)) back.set(m, []); back.get(m).push(n); }
+    goal.rem = 0; const todo = [goal]; for (let h = 0; h < todo.length; h++) { const n = todo[h]; for (const p of back.get(n) || []) { if (p === goal) continue; const r = n.rem + Math.max(1, Math.hypot(n.x - p.x, n.y - p.y)); if (r < p.rem - 0.01) { p.rem = r; todo.push(p); } } }
+    const total = race ? line.rem : Math.min(...goal.next.map(n => n.rem)) + 8;
+    for (const n of nodes) for (const m of n.next) m.prev.push(n);
+    // a grid to find the road near any spot
+    const grid = new Map(), cellOf = (x, y) => Math.floor(x / CELL) + Math.floor(y / CELL) * 4096; for (const n of nodes) { const c = cellOf(n.x, n.y); if (!grid.has(c)) grid.set(c, []); grid.get(c).push(n); }
+    const around = (x, y, fn, r = 1) => { const X = Math.floor(x / CELL), Y = Math.floor(y / CELL); for (let v = Y - r; v <= Y + r; v++) for (let u = X - r; u <= X + r; u++) { const l = grid.get(u + v * 4096); if (l) for (const n of l) fn(n); } };
+    // ground: one byte for every 4 units
+    const mw = WX / 4, mh = WY / 4, km = new Uint8Array(mw * mh), T = (x, y) => S.tiles[Math.max(0, Math.min(ghT - 1, y)) * gwT + Math.max(0, Math.min(gwT - 1, x))], f = [0, 0, 0, 0, 0];
+    for (let Y = -1; Y < ghT; Y++) for (let X = -1; X < gwT; X++) { const t = [T(X, Y), T(X + 1, Y), T(X, Y + 1), T(X + 1, Y + 1)], flat = t[0] === t[1] && t[1] === t[2] && t[2] === t[3], x0 = X * 16 + 8, y0 = Y * 16 + 8;
+      for (let v = 0; v < 16; v++) { const y = y0 + v; if (y < 0 || y >= mh) continue; for (let u = 0; u < 16; u++) { const x = x0 + u; if (x < 0 || x >= mw) continue; let k = t[0]; if (!flat) { const a = (u + 0.5) / 16, b = (v + 0.5) / 16; f.fill(0); f[t[0]] += (1 - a) * (1 - b); f[t[1]] += a * (1 - b); f[t[2]] += (1 - a) * b; f[t[3]] += a * b; if (f[2] > 0.5) k = f[2] > 0.96 ? DEEP : f[2] < 0.58 ? FOAM : WADE; else { k = 0; let m = f[0]; for (const q of [1, 3, 4]) if (f[q] > m) { m = f[q]; k = q; } if (k === 0 && f[1] + f[2] > 0.42) k = 1; } } km[y * mw + x] = k; } } }
+    const kindAt = (x, y) => km[Math.max(0, Math.min(mh - 1, y >> 2)) * mw + Math.max(0, Math.min(mw - 1, x >> 2))];
+    for (const n of nodes) { const k = kindAt(n.x, n.y); n.wet = (k === DEEP || k === WADE) && Math.abs(n.z) < 6; }
+    for (const n of nodes) { const hole = n.z < -1 && n.z > ROOF - 2, pit = n.k === "gap" && n.z < 8; if (!hole && !pit) continue; const R = n.half + 18; for (let t = -R; t <= R; t += 2) for (let u = -6; u <= 6; u += 2) { const x = (n.x + n.c * u - n.s * t) >> 2, y = (n.y + n.s * u + n.c * t) >> 2; if (x < 0 || y < 0 || x >= mw || y >= mh) continue; const q = y * mw + x; if (hole) km[q] = HOLE; else if (km[q] !== DEEP && km[q] !== WADE && km[q] !== FOAM) km[q] = PIT; else km[q] = DEEP; } }
+    // thin bridges where another road goes underneath, solid banks everywhere else
+    for (const n of nodes) if (n.z > 6) around(n.x, n.y, m => { if (m.z < n.z - 26 && m.z > -8 && Math.hypot(m.x - n.x, m.y - n.y) < n.half + m.half + 24) n.thin = 1; });
+    // Barriers: a strip of run-off each side, pulled in wherever another bit of track is close by, so nobody can hop across.
+    const loop = d => race ? Math.abs(d) : Math.min(Math.abs(d), Math.abs(total - Math.abs(d))), on = nodes.filter(n => n.rem < Infinity || n.L.dir), RUN = 52;
+    for (const n of nodes) { n.off = [RUN, RUN]; n.mouth = 0; n.wall = [0, 0]; } for (const n of on) {
+      if (n.z > 5 || n.z < -2) n.off = [10, 10]; else if (n.k === "gap" || n.k === "lip" || n.k === "pad") n.off = [30, 30];
+      const N = n.L.nodes, a = N[Math.max(0, n.i - 5)], b = N[Math.min(N.length - 1, n.i + 5)]; let turn = b.a - a.a; while (turn > Math.PI) turn -= TAU; while (turn < -Math.PI) turn += TAU; const len = (b.i - a.i) * 8 || 8, R = Math.abs(len / (turn || 1e-6)), g = turn > 0 ? 1 : 0; n.off[g] = Math.max(12, Math.min(n.off[g], R * 0.8 - n.half));
+      around(n.x, n.y, m => { if (m.L === n.L && Math.abs(m.i - n.i) < 60) return; if (Math.abs(m.z - n.z) > 30 || (m.rem < Infinity && loop(m.rem - n.rem) < 600)) return; const dx = m.x - n.x, dy = m.y - n.y, al = dx * n.c + dy * n.s; if (Math.abs(al) > 14) return; const sd = dy * n.c - dx * n.s, room = Math.abs(sd) - n.half - m.half; if (room < 16) { n.mouth = 1; n.off = [Math.min(n.off[0], 20), Math.min(n.off[1], 20)]; } else { const q = sd > 0 ? 1 : 0; n.off[q] = Math.max(12, Math.min(n.off[q], room / 2 - 5)); } }, 2); }
+    // Banking: the outside of a bend is lifted. It fades away near lines, jumps, junctions and tunnels.
+    for (const n of nodes) if (n.mouth || n.z < -1 || ["gap", "lip", "pad", "box", "stop"].includes(n.k)) n.b = 0;
+    for (let pass = 0; pass < 10; pass++) for (let i = 0; i < nodes.length; i++) { const n = nodes[pass & 1 ? nodes.length - 1 - i : i]; if (!n.b) continue; for (const l of [n.next, n.prev]) for (const m of l) n.b = Math.max(m.b - 0.07, Math.min(m.b + 0.07, n.b)); if ((!n.next.length || !n.prev.length) && n.L.dir === 0) n.b = 0; }
+    for (const n of nodes) { n.tilt = -n.b * 0.34; if (Math.abs(n.b) > 0.12) n.off[n.b > 0 ? 0 : 1] = 10; }
+    // No rail where the edge of one road lies on top of another: that is a merge, not a drop.
+    for (const n of nodes) { n.open = [0, 0]; for (const g of [0, 1]) { const t = (g ? 1 : -1) * (n.half + 20), h = edge(n, t); if (h < 3) continue; const x = n.x - n.s * t, y = n.y + n.c * t; around(x, y, m => { if (n.open[g] || (m.L === n.L && Math.abs(m.i - n.i) < 40)) return; const dx = x - m.x, dy = y - m.y, al = dx * m.c + dy * m.s; if (Math.abs(al) > 9) return; const sd = dy * m.c - dx * m.s; if (Math.abs(sd) < m.half + 8 && (Math.abs(edge(m, sd) - h) < 34 || (m.L !== n.L && m.rem < Infinity && loop(m.rem - n.rem) < 260))) n.open[g] = 1; }); } }
+    for (let pass = 0; pass < 12; pass++) for (let i = 0; i < on.length; i++) { const n = on[pass & 1 ? on.length - 1 - i : i]; for (const m of n.next.concat(n.prev)) for (const g of [0, 1]) if (m.off[g] + 5 < n.off[g]) n.off[g] = m.off[g] + 5; }
+    for (const n of on) for (const g of [0, 1]) { if (n.z > 5 || n.z < -2 || n.mouth) continue; const t = (g ? 1 : -1) * (n.half + n.off[g]); if (edge(n, t) > n.z + 5) continue; const x = n.x - n.s * t, y = n.y + n.c * t; let show = 1; around(x, y, m => { if (!show || m === n || Math.abs(m.z - n.z) > 30) return; const d = Math.hypot(m.x - x, m.y - y); if (d < m.half + 9) show = 0; else if (m.L !== n.L && m.rem < Infinity && loop(m.rem - n.rem) < 600 && d < m.half + Math.min(...m.off) * 0.85) show = 0; }, 1); n.wall[g] = show; }
+    const gates = []; for (const L of lanes) { if (L.type === "start") gates.push({ n: line, kind: race ? "start" : "line" }); if (L.type === "finish") gates.push({ n: goal, kind: "line" }); if (L.type === "gate") gates.push({ n: L.nodes[L.nodes.length >> 1], kind: "gate" }); if (S.size === "long") L.nodes.forEach((n, i) => { const p = L.nodes[i - 1]; if (p && Math.floor(p.x / (SW * K)) !== Math.floor(n.x / (SW * K)) && n.z > -10) gates.push({ n, kind: "gate" }); }); }
+    // things on the road and scenery
+    const by = new Map(lanes.map(L => [L.key, L])), stuff = S.stuff.map(o => { const L = o.key && by.get(o.key), it = { t: o.t, gone: 0, home: null }; if (!L) return { ...it, x: o.x * K, y: o.y * K, z: 0, a: 0, half: 30 }; const u = L.dir < 0 ? 1 - o.u : o.u, n = L.nodes[Math.round(u * (L.nodes.length - 1))], side = (L.dir < 0 ? -1 : 1) * o.side * K; return { ...it, n, side, x: n.x - n.s * side, y: n.y + n.c * side, z: edge(n, side), a: n.a, half: n.half }; });
+    const clear = (x, y, r) => { let ok = 1; around(x, y, n => { if (Math.hypot(n.x - x, n.y - y) < n.half + r) ok = 0; }, 2); return ok; }, props = [], big = { tree: 3, palm: 3, pine: 7, tower: 13, house: 8, crowd: 5, sign: 4 }, sp = { 0: "tree", 1: "palm", 3: "pine", 4: "tower" };
+    if (S.wild) for (let q = 0; q < S.cols * S.rows; q++) for (let i = 0; i < 260; i++) { const e = i + q * 700, x = (Math.floor(roll(e) * (SW - 14)) + 5 + (q % S.cols) * SW) * K, y = (Math.floor((i + roll(e + 500)) / 260 * (SH - 24)) + 10 + Math.floor(q / S.cols) * SH) * K, k = kindAt(x, y), t = sp[k]; if (!t || (k === 1 && i % 3) || (k === 4 && i % 4) || (k === 3 && i % 2) || !clear(x, y, k === 4 ? 100 : 70)) continue; props.push({ x, y, z: 0, t, big: big[t] * (0.85 + roll(e + 9) * 0.35), flip: i & 1, r: k === 4 ? 26 : 7 }); }
+    for (const o of S.stamps) props.push({ x: o.x * K, y: o.y * K, z: 0, t: o.t, big: big[o.t], flip: 0, r: o.t === "sign" ? 6 : 14 });
+    return { K, race, lanes, nodes, goal, line, total, around, km, mw, mh, WX, WY, kindAt, gates, stuff, props, themes: S.themes, cols: S.cols, rows: S.rows, sky: S.sky, time: S.time, name: S.name, uid: S.uid, laps: race ? 1 : 3, long: S.size === "long" };
+  }
+  return { build, edge, DEEP, HOLE, PIT, WADE, FOAM, ROOF };
+})();
