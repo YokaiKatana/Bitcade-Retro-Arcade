@@ -11,7 +11,8 @@ canvas{display:block;width:min(100vw,177.78vh);aspect-ratio:16/9;image-rendering
 <canvas id="screen" width="480" height="270" tabindex="0" role="img" aria-label="Track builder. Drag track pieces onto the map, then draw between their loose ends to join them up."></canvas>
 <input id="name" maxlength="16" aria-label="Course name" autocomplete="off" tabindex="-1">
 <div id="live" aria-live="polite"></div>
-<script>
+<script src="../input.js"></script><script>
+try { Input.use(JSON.parse(localStorage.getItem("bitcade") || "{}")); } catch { }
 // Opened from the arcade? Then the Home key, or Select on a pad, goes back to it.
 if (/arcade/.test(location.search)) { let gone = 0, was = true; window.toArcade = () => { if (gone++) return; try { Shelf.now(); } catch { } location.href = "../index.html"; }; addEventListener("keydown", e => { if (e.code === "Home") { e.preventDefault(); toArcade(); } }); setInterval(() => { let on = false; try { for (const p of navigator.getGamepads()) if (p && p.connected && p.buttons.length > 5) on = on || !!p.buttons[p.mapping === "standard" ? 8 : p.axes.length >= 8 && p.buttons.length >= 15 ? 10 : 6]?.pressed; } catch { } if (on && !was && document.hasFocus()) toArcade(); was = on; }, 60); }
 </script><script src="art.js"></script><script src="faces.js"></script><script src="views.js"></script><script src="karts.js"></script><script src="sound.js"></script><script src="track.js"></script><script src="stuff.js"></script><script src="world.js"></script><script src="course.js"></script><script src="view3.js"></script><script src="race.js"></script><script src="builder.js"></script>

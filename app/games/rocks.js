@@ -13,7 +13,7 @@ game({ id: "rocks", name: "ROCK DRIFT", short: "ROCKS", bits: 16, blurb: "SPIN, 
   tune: { bpm: 112, root: 50, ch: [[0, 7, 12], [-4, 3, 8], [-2, 5, 10], [0, 7, 12]], bass: "r..r..r.r..r..r.", lead: ["0...7...c...7...", "3...8...c...8...", "5...a...e...a...", "7..5..3..0......"] },
   how: ["LEFT RIGHT  TURN", "UP       THRUST", "BUTTON   SHOOT", "X        ESCAPE JUMP", "", "BIG ROCKS SPLIT UP", "GRAB THE GIFTS", "WATCH FOR SAUCERS"],
   make() {
-    const S = { score: 0, over: false, level: 0, lives: 3, t: 0, fx: new Bits(), rocks: [], shots: [], bad: [], gifts: [], gun: "", gunT: 0, shield: 0, extra: 10000, saucer: null, sat: 700 };
+    const S = { score: 0, over: false, level: Opt.level() - 1, lives: 3, t: 0, fx: new Bits(), rocks: [], shots: [], bad: [], gifts: [], gun: "", gunT: 0, shield: 0, extra: 10000, saucer: null, sat: 700 };
     const wrap = o => { o.x = (o.x + W + 20) % (W + 20); o.y = (o.y + H + 20) % (H + 20); }, X = o => o.x - 10, Y = o => o.y - 10, gap = (a, b) => { let x = Math.abs(a.x - b.x), y = Math.abs(a.y - b.y); return Math.hypot(Math.min(x, W + 20 - x), Math.min(y, H + 20 - y)); };
     const rock = (x, y, k, a = rnd(TAU)) => { const v = (0.3 + k * 0.28 + rnd(0.3)) * (1 + S.level * 0.06); S.rocks.push({ x, y, k, dx: Math.cos(a) * v, dy: Math.sin(a) * v, r: rnd(16), s: (rnd(1) - 0.5) * 0.16, set: rnd(1) < 0.72 ? (S.level - 1) % 3 : ri(0, 2), hot: 0 }); };
     const ship = () => { S.me = { x: W / 2 + 10, y: H / 2 + 10, dx: 0, dy: 0, a: -Math.PI / 2 }; S.safe = 150; }; function field() { S.level++; for (let i = 0; i < Math.min(9, 2 + S.level); i++) { let x, y; do { x = rnd(W); y = rnd(H); } while (Math.hypot(x - S.me.x, y - S.me.y) < 80); rock(x, y, 0); } S.msg = 110; } ship(); field();

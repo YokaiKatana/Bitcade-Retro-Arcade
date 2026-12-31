@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "file": "games-1.3.0.pack",
-  "sha256": "a3ee2d676532c2c17fe0f9467a7c7961d1146c0db3bf95530d2b69880f12c23f",
-  "size": 356885,
+  "version": "1.4.0",
+  "file": "games-1.4.0.pack",
+  "sha256": "10abc54e41cd38e0fffb321896ae0bc24601210b099d9a9f0bc8062b3c9dad4f",
+  "size": 371386,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: ROCKET ROVER"
+  "notes": "A WALL OF TVS, SETTINGS FOR EACH GAME, YOUR OWN CONTROLS, PADS NOTICED"
 }
