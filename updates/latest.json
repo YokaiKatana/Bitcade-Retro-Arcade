@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "file": "games-1.4.0.pack",
-  "sha256": "10abc54e41cd38e0fffb321896ae0bc24601210b099d9a9f0bc8062b3c9dad4f",
-  "size": 371386,
+  "version": "1.4.1",
+  "file": "games-1.4.1.pack",
+  "sha256": "d2d0cbdfe918dcd45bfad4c924dbe6546be7dc9bf860177743c41d407319406a",
+  "size": 371555,
   "minRuntime": "1.0.0",
-  "notes": "A WALL OF TVS, SETTINGS FOR EACH GAME, YOUR OWN CONTROLS, PADS NOTICED"
+  "notes": "THE MOUSE NO LONGER SCROLLS THE WALL BY ITSELF, UP NO LONGER FIRES IN BUBBLE BOTHER"
 }
