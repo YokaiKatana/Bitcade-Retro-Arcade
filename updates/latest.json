@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "file": "games-1.4.1.pack",
-  "sha256": "d2d0cbdfe918dcd45bfad4c924dbe6546be7dc9bf860177743c41d407319406a",
-  "size": 371555,
+  "version": "1.4.2",
+  "file": "games-1.4.2.pack",
+  "sha256": "21c84a7b760d1188edf3116e1e94c5dc29f20d3bce8a4483117052d3c9cb5f14",
+  "size": 371574,
   "minRuntime": "1.0.0",
   "notes": "THE MOUSE NO LONGER SCROLLS THE WALL BY ITSELF, UP NO LONGER FIRES IN BUBBLE BOTHER"
 }
