@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "file": "games-1.5.0.pack",
-  "sha256": "263c73949cf6bde3eaf81b5019e64790eae9595ba82802a4109114769fc54edf",
-  "size": 399798,
+  "version": "1.5.1",
+  "file": "games-1.5.1.pack",
+  "sha256": "203566e06e5f5a12ed16ae874d7c0bafda556118fbd1a1daa7c1dfbf5b12bdc3",
+  "size": 404526,
   "minRuntime": "1.0.0",
-  "notes": "THE BIG NEBULA RUN: SHOP, FOUR GUNS, HELPERS, SIX NEW BOSSES, SECRET STAGE"
+  "notes": "BOMB BUDDIES: CLEVERER ROBOTS, TEN PICTURE POWER-UPS"
 }
