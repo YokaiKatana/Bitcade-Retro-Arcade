@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "file": "games-1.7.0.pack",
-  "sha256": "f3c7e67419ecce90cfe7ce175997ddab2bed4632d3e010910955ac74d1116ae0",
-  "size": 455035,
+  "version": "1.8.0",
+  "file": "games-1.8.0.pack",
+  "sha256": "05ba2082ef29c8ec9037bdb71c2929e423bb08de087156870dd6a5b2d74117f6",
+  "size": 483163,
   "minRuntime": "1.0.0",
-  "notes": "BLOCK DROP REBUILT: T-SPINS, VERSUS, SIX WAYS TO PLAY, TEN PLACES"
+  "notes": "NEW GAME: BRAMBLE HALL! A JUNGLE, AN OLD HOUSE AND A VERY BIG BEAST. THREE SETS OF BEEPER SOUNDS TO PICK FROM"
 }
