@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
-  "file": "games-1.8.0.pack",
-  "sha256": "05ba2082ef29c8ec9037bdb71c2929e423bb08de087156870dd6a5b2d74117f6",
-  "size": 483163,
+  "version": "1.9.0",
+  "file": "games-1.9.0.pack",
+  "sha256": "defb942125320d1cc2737ce3b01c3a09a12252b90c81e271aa2cff42b91ceb4a",
+  "size": 496490,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: BRAMBLE HALL! A JUNGLE, AN OLD HOUSE AND A VERY BIG BEAST. THREE SETS OF BEEPER SOUNDS TO PICK FROM"
+  "notes": "NEW GAME: MOON FROG! A FROG BY DAY, A PRINCE BY NIGHT. BRAMBLE HALL NOW USES BEEPER SET 2"
 }

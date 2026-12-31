@@ -19,6 +19,7 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 | | Bubble Bother |
 | Rocket Rover | Tin Can Tanks |
 | Bramble Hall (a jungle and a haunted house) | Bomb Buddies (battles, teams and an adventure) |
+| Moon Frog (climbing puzzles seen from the corner) | |
 
 Another 35 are in as early demos, marked DEMO on the screen:
 
