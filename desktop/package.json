@@ -1,7 +1,7 @@
 {
   "name": "bitcade-retro-arcade",
   "productName": "Bitcade Retro Arcade",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "description": "A little arcade of 8-bit and 16-bit pixel games",
   "main": "main.js",
   "private": true

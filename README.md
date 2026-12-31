@@ -42,7 +42,7 @@ Press down in the arcade for the whole list. There, C marks a game KEEP, CHANGE 
 ## Installing (Debian and friends, 64-bit)
 
 ```
-sudo apt install ./bitcade-retro-arcade_1.0.0_amd64.deb
+sudo apt install ./bitcade-retro-arcade_1.2.1_amd64.deb
 ```
 
 To remove it: `sudo apt remove bitcade-retro-arcade`
