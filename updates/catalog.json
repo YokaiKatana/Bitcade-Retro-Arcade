@@ -1,11 +1,11 @@
 {
- "version": "1.16.0",
+ "version": "1.16.1",
  "minRuntime": "1.3.0",
- "notes": "BIGGER WINDOW, MORE TELLIES",
+ "notes": "RED FRAMES ON DEMOS",
  "core": {
-  "file": "parts/core-24daf8e566.pack",
-  "sha256": "24daf8e566eadd0a30c88b5b4f92b9bd6fc9f67b8ceadb7ab7ff82a0ab93c49b",
-  "size": 246036
+  "file": "parts/core-dc2484a1d8.pack",
+  "sha256": "dc2484a1d83e74820ad70614f4a0cb187f37928994db21c03b8cfd524cb2f214",
+  "size": 246225
  },
  "games": {
   "kart": {

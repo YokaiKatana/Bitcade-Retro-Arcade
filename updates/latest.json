@@ -1,8 +1,8 @@
 {
-  "version": "1.16.0",
-  "file": "games-1.16.0.pack",
-  "sha256": "9abd1a3de9c3b74969510b27ac2deaf3bc6b1ab9f11dd07414a2e3d88ee484e1",
-  "size": 764314,
+  "version": "1.16.1",
+  "file": "games-1.16.1.pack",
+  "sha256": "8d313105c7e5191d58fbab404f2f8e2d24bd4f5eea81da6bd70d775bf3e7891f",
+  "size": 764502,
   "minRuntime": "1.0.0",
-  "notes": "BIGGER WINDOW, MORE TELLIES"
+  "notes": "RED FRAMES ON DEMOS"
 }
