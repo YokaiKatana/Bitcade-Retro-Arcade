@@ -1,8 +1,8 @@
 {
-  "version": "1.14.0",
-  "file": "games-1.14.0.pack",
-  "sha256": "83e1dfa1b8a8f3860e82aa7f7e5f2a49fd84f8c4ed444962a4907bbe1d6e46c9",
-  "size": 744431,
+  "version": "1.15.0",
+  "file": "games-1.15.0.pack",
+  "sha256": "6cee4459716c823419f8fdd0ee422a2ea4bcd977717f9e8abcb68038841040d8",
+  "size": 762860,
   "minRuntime": "1.0.0",
-  "notes": "SIX NEW GAMES"
+  "notes": "DRILL DOWN: DIG DEEP"
 }

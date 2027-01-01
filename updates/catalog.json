@@ -1,11 +1,11 @@
 {
- "version": "1.14.0",
+ "version": "1.15.0",
  "minRuntime": "1.3.0",
- "notes": "SIX NEW GAMES",
+ "notes": "DRILL DOWN: DIG DEEP",
  "core": {
-  "file": "parts/core-4c6c5e860e.pack",
-  "sha256": "4c6c5e860e898476d7adf9919842a1ffc6332d542ea30792881e7cbe76a7ddba",
-  "size": 240712
+  "file": "parts/core-2fc70cab96.pack",
+  "sha256": "2fc70cab9665b71aa2ef066eed5def52d400a0b53b92304269d8bd2a10baa7ce",
+  "size": 244605
  },
  "games": {
   "kart": {
@@ -307,6 +307,11 @@
    "file": "parts/sheep-51c38f227c.pack",
    "sha256": "51c38f227c27f663ca3d63f8a0bdd6830fa6076c1591e88f8443a5c8476eaa0e",
    "size": 8760
+  },
+  "drill": {
+   "file": "parts/drill-788fb3d90c.pack",
+   "sha256": "788fb3d90c5fecc371a1164bea6e8d6d909faca0f3039a5491003306b9885d18",
+   "size": 14179
   }
  }
 }

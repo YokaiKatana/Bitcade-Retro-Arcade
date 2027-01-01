@@ -60,5 +60,6 @@ window.BITCADE_SHOP = [
 {"id": "feather", "name": "FEATHER FIGHT", "short": "FEATHER", "bits": 8, "players": 2, "demo": true, "blurb": "FLAP HIGHER THAN THE OTHER BIRD. 1 OR 2 PLAYERS", "tint": ["#e04848", "#802030", "#f8d838"]},
 {"id": "snip", "name": "SNIP!", "short": "SNIP", "bits": 16, "players": null, "demo": true, "blurb": "CUT OUT THE DARK TO FIND THE PICTURE", "tint": ["#30a890", "#185848", "#a0ffe0"]},
 {"id": "stack", "name": "STACK SHACK", "short": "STACK", "bits": 8, "players": null, "demo": true, "blurb": "GIANT BURGERS. VERY CROSS SAUSAGES", "tint": ["#e07830", "#803810", "#fff0a0"]},
-{"id": "sheep", "name": "SHEEP SAVER", "short": "SHEEP", "bits": 16, "players": null, "demo": true, "blurb": "SAUCERS ARE AFTER THE FLOCK. BAA!", "tint": ["#40a0e0", "#185088", "#c8ff80"]}
+{"id": "sheep", "name": "SHEEP SAVER", "short": "SHEEP", "bits": 16, "players": null, "demo": true, "blurb": "SAUCERS ARE AFTER THE FLOCK. BAA!", "tint": ["#40a0e0", "#185088", "#c8ff80"]},
+{"id": "drill", "name": "DRILL DOWN", "short": "DRILL", "bits": 16, "players": null, "demo": true, "blurb": "DIG DEEP. MIND YOUR HEAD. KEEP BREATHING", "tint": ["#e8a030", "#7c4818", "#fff0a0"]}
 ];

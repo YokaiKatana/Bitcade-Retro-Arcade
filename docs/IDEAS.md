@@ -18,3 +18,5 @@ Bubble Bobble, Marble Madness, Track & Field
 Mega Man, Contra, Zelda, Micro Machines, WarioWare
 
 Done in 1.14: Gem Grotto (Boulder Dash), Hop to the Top (Q*bert), Feather Fight (Joust), Snip! (Qix), Stack Shack (BurgerTime), Sheep Saver (Defender). First versions.
+
+Done in 1.15: Drill Down (Mr. Driller). First version.

@@ -1,1 +1,1 @@
-window.BITCADE_VERSION = "1.14.0";
+window.BITCADE_VERSION = "1.15.0";
