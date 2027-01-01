@@ -1,5 +1,5 @@
 "use strict";
-// Bitcade: the bits every game shares. Pictures, words, buttons, sound and scores.
+// Mega Bit Arcade: the bits every game shares. Pictures, words, buttons, sound and scores.
 const W = 320, H = 180, TAU = Math.PI * 2, INK = "#181018", cv = document.getElementById("screen"), LIVE = document.getElementById("live");
 const canvas = (w, h) => Object.assign(document.createElement("canvas"), { width: w, height: h }), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), rnd = n => Math.random() * n, ri = (a, b) => a + Math.floor(Math.random() * (b - a + 1)), pick = a => a[Math.floor(Math.random() * a.length)], sgn = Math.sign, hash = n => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
 const near = (a, b, r) => (a.x - b.x) ** 2 + (a.y - b.y) ** 2 < r * r, hits = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;

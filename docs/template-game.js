@@ -1,5 +1,5 @@
 "use strict";
-// STAR CATCHER: a tiny but complete Bitcade game. Copy it, rename it, make it yours.
+// STAR CATCHER: a tiny but complete Mega Bit Arcade game. Copy it, rename it, make it yours.
 {
   // Sprites are typed as rows of letters. "." is see-through, every other letter is a colour in the list after it.
   const ART = sheet({ k: "#181020", g: "#58c838", G: "#288028", w: "#ffffff", y: "#f8d838", o: "#d08818", r: "#e83848" }, {

@@ -1,6 +1,6 @@
-# Making a game for Bitcade
+# Making a game for Mega Bit Arcade
 
-A Bitcade game is **one JavaScript file**. No libraries, no picture or sound files, no web addresses, no HTML.
+A Mega Bit Arcade game is **one JavaScript file**. No libraries, no picture or sound files, no web addresses, no HTML.
 Start from [`template-game.js`](template-game.js), which is a complete little game, and read a finished one in
 [`app/games`](../app/games) for more ideas (`fishing.js` is a short one).
 

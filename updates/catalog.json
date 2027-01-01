@@ -1,11 +1,11 @@
 {
- "version": "1.20.0",
+ "version": "1.21.0",
  "minRuntime": "1.3.0",
- "notes": "NEW NAMES, KING KAIJU AND BITTY",
+ "notes": "NOW CALLED MEGA BIT ARCADE!",
  "core": {
-  "file": "parts/core-9945e7ec97.pack",
-  "sha256": "9945e7ec97fbfdc73d635cb6809e4d3f3ac360665f82b9dd01283048fd3d927b",
-  "size": 254647
+  "file": "parts/core-ba5567d00d.pack",
+  "sha256": "ba5567d00d7b0689f364dc8e46454ab2959b2ca2bcf4748b521b12942ebcb72f",
+  "size": 255203
  },
  "games": {
   "kart": {

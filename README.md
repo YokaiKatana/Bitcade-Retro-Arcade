@@ -1,4 +1,4 @@
-# Bitcade Retro Arcade
+# Mega Bit Arcade
 
 Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Sixty-one games, one wall of televisions, no quarters needed.
 
@@ -58,10 +58,12 @@ time limit, auto fire and a few of its own, such as how lively the jet pack is i
 ## Installing (Debian and friends, 64-bit)
 
 ```
-sudo apt install ./bitcade-retro-arcade_1.3.0_amd64.deb
+sudo apt install ./mega-bit-arcade_1.4.0_amd64.deb
 ```
 
-To remove it: `sudo apt remove bitcade-retro-arcade`
+To remove it: `sudo apt remove mega-bit-arcade`
+
+It used to be called Bitcade Retro Arcade. Installing this one takes the old one away and keeps your scores, games and settings.
 
 ## Picking your games
 

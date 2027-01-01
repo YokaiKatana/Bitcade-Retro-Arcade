@@ -1,8 +1,8 @@
 {
-  "version": "1.20.0",
-  "file": "games-1.20.0.pack",
-  "sha256": "39e866dd2280277b2216f250aa9ecf1f7ca60da583076d8f3d48960dd4869bf3",
-  "size": 812974,
+  "version": "1.21.0",
+  "file": "games-1.21.0.pack",
+  "sha256": "6d99f2e26cd14a1b613cb3dcc8cb8c4327ff6b719be8378bc12c900a3c1ca9bf",
+  "size": 813553,
   "minRuntime": "1.0.0",
-  "notes": "NEW NAMES, KING KAIJU AND BITTY"
+  "notes": "NOW CALLED MEGA BIT ARCADE!"
 }

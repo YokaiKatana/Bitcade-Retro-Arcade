@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bitcade Retro Arcade</title>
+<title>Mega Bit Arcade</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:#0c0618;display:grid;place-items:center;overflow:hidden}
 #wrap{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9}canvas{display:block;width:100%;height:100%;image-rendering:pixelated;outline:none;touch-action:none}
@@ -8,7 +8,7 @@
 #wrap.wide{width:100vw;height:100vh;aspect-ratio:auto}#wrap.wide #lines{background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--u)*.667),rgba(0,0,0,.32) calc(var(--u)*.667),rgba(0,0,0,.32) var(--u),transparent var(--u),transparent calc(var(--u)*2))}
 #live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style></head><body>
-<div id="wrap"><canvas id="screen" width="320" height="180" tabindex="0" role="img" aria-label="Bitcade Retro Arcade. A wall of televisions, one for each game. Choose one with the arrow keys, then press Enter."></canvas><div id="lines" hidden></div></div><div id="live" aria-live="polite"></div>
+<div id="wrap"><canvas id="screen" width="320" height="180" tabindex="0" role="img" aria-label="Mega Bit Arcade. A wall of televisions, one for each game. Choose one with the arrow keys, then press Enter."></canvas><div id="lines" hidden></div></div><div id="live" aria-live="polite"></div>
 <script src="version.js"></script><script src="font.js"></script><script src="input.js"></script><script src="engine.js"></script><script src="shop.js"></script><script src="sizes.js"></script><script src="stage.js"></script><script src="themes.js"></script>
 <script src="games/list.js"></script>
 <script>Stage.boot();</script></body></html>
