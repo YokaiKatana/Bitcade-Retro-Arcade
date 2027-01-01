@@ -1,8 +1,8 @@
 {
-  "version": "1.15.0",
-  "file": "games-1.15.0.pack",
-  "sha256": "6cee4459716c823419f8fdd0ee422a2ea4bcd977717f9e8abcb68038841040d8",
-  "size": 762860,
+  "version": "1.16.0",
+  "file": "games-1.16.0.pack",
+  "sha256": "9abd1a3de9c3b74969510b27ac2deaf3bc6b1ab9f11dd07414a2e3d88ee484e1",
+  "size": 764314,
   "minRuntime": "1.0.0",
-  "notes": "DRILL DOWN: DIG DEEP"
+  "notes": "BIGGER WINDOW, MORE TELLIES"
 }
