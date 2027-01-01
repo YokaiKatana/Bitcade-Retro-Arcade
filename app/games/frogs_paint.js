@@ -29,5 +29,5 @@ const SL = (() => {
     fn(q);
     const c = canvas(w, h), g = c.getContext("2d"); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const v = px[y * w + x]; if (v) { g.fillStyle = v; g.fillRect(x, y, 1, 1); } } return c;
   }
-  return { R: R1, build, nz, sm };
+  return { R: R1, fine, build, nz, sm };
 })();

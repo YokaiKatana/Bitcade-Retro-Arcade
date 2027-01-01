@@ -12,7 +12,7 @@ Each one would be its own game, with new names, characters, maps, art and music.
 - **Turn-based battles**, inspired by Advance Wars
 
 ## Home computers
-Lemmings, Skool Daze
+Skool Daze
 
 ## Consoles
 Mega Man, Contra, Zelda, Micro Machines, WarioWare

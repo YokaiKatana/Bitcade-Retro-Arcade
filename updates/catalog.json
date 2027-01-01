@@ -1,11 +1,11 @@
 {
- "version": "1.22.1",
+ "version": "1.23.0",
  "minRuntime": "1.3.0",
- "notes": "FROGS OF WAR: EASIER, AND CONTINUES",
+ "notes": "NEW GAME: MIND THE DUCKS",
  "core": {
-  "file": "parts/core-1e9dd21e3f.pack",
-  "sha256": "1e9dd21e3fd399ffb9a71997ecf6cbcd9502544ed0ef7859a4b29ea89927e856",
-  "size": 259363
+  "file": "parts/core-4e425e86d1.pack",
+  "sha256": "4e425e86d19242a83c259ac7b9f73df33f930b967db3ce5ba88fd9faaf4b4a0d",
+  "size": 262598
  },
  "games": {
   "kart": {
@@ -13,10 +13,15 @@
    "sha256": "8238801ab33fc5f948683b20fa35815bad9963e982930a9297faba2fb23d15a4",
    "size": 120029
   },
+  "mind": {
+   "file": "parts/mind-4b76ccc52d.pack",
+   "sha256": "4b76ccc52d74128159a86574976877496de3925013caf49d2615ed8a40959c55",
+   "size": 40177
+  },
   "frogs": {
-   "file": "parts/frogs-c18cadae87.pack",
-   "sha256": "c18cadae877925bb73b8575d332fa7d892f565c1a2dc60ad760f5602057a30c4",
-   "size": 63213
+   "file": "parts/frogs-67b8cfdf44.pack",
+   "sha256": "67b8cfdf44d758e444bf426244fc6ac7941f7a64726ade7e6dea6e86257f7a0e",
+   "size": 63217
   },
   "nebula": {
    "file": "parts/nebula-b1088b9443.pack",

@@ -1,8 +1,8 @@
 {
-  "version": "1.22.1",
-  "file": "games-1.22.1.pack",
-  "sha256": "024c762acd68a5ddef1158eeeee839445bb5687defecdc6d0964c9f4376b496f",
-  "size": 880224,
+  "version": "1.23.0",
+  "file": "games-1.23.0.pack",
+  "sha256": "b67047674a8d0e62711c3a086224c661e4ac664279d1a8b867aadf00e938896b",
+  "size": 919469,
   "minRuntime": "1.0.0",
-  "notes": "FROGS OF WAR: EASIER, AND CONTINUES"
+  "notes": "NEW GAME: MIND THE DUCKS"
 }
