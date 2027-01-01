@@ -1,8 +1,8 @@
 {
-  "version": "1.23.0",
-  "file": "games-1.23.0.pack",
-  "sha256": "b67047674a8d0e62711c3a086224c661e4ac664279d1a8b867aadf00e938896b",
-  "size": 919469,
+  "version": "1.24.0",
+  "file": "games-1.24.0.pack",
+  "sha256": "421ede1d2727d92d3369c52c5df2b44adc3a43b6dcac26a97530df252ac6a877",
+  "size": 923314,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: MIND THE DUCKS"
+  "notes": "BIT BROS: TRY THE NEW BOOTS"
 }

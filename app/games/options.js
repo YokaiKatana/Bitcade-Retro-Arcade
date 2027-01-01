@@ -7,6 +7,7 @@ const Opt = (() => {
   const AUTO = "nebula jelly rocks tanks chopper umbrella mole".split(" "), CLOCK = "puddle duck crate sunset ski bop".split(" "), YES = ["OFF", "ON"];
   // extras: key, name, choices shown, values, the usual one
   const MORE = {
+    puddle: [["mode", "GAME", ["THE GAME", "PRACTICE RUN"], [0, 1], 0], ["boots", "BOOTS", ["1985 PLUS", "1985 EXACT", "SIXTEEN BIT", "OLD BOOTS"], [0, 1, 2, 3], 0]],
     frogs: [["skill", "SKILL", ["EASY", "NORMAL", "HARD"], [0, 1, 2], 1]],
     drill: [["mode", "GAME", ["500 METRES", "1000 METRES", "ENDLESS"], [0, 1, 2], 0]],
     rover: [["fly", "JET PACK", ["FLOATY", "NORMAL", "SNAPPY"], [0, 1, 2], 1]], blocks: [["mode", "GAME", ["ORIGINAL", "ATTACK", "PUZZLE", "40 ROW RACE", "2 MINUTE BLITZ", "DIG IT OUT", "BEAT THE ROBOT", "OLD SCHOOL"], [0, 7, 8, 1, 2, 3, 4, 5], 0], ["das", "SLIDE STARTS", ["FLASH", "QUICK", "BRISK", "NORMAL", "RELAXED", "SLOW"], [5, 7, 8, 10, 13, 17], 10], ["arr", "SLIDE SPEED", ["INSTANT", "FASTEST", "NORMAL", "STEADY", "SLOW"], [0, 1, 2, 3, 5], 2], ["ghost", "LANDING GUIDE", YES, [0, 1], 1], ["odd", "DIG + VERSUS POWERS", YES, [0, 1], 0], ["clever", "RIVALS", ["GENTLE", "HANDY", "SHARP", "RUTHLESS"], [0, 1, 2, 3], 1]], bubble: [["aim", "AIMING LINE", YES, [0, 1], 1]], sunset: [["gas", "AUTO GO", YES, [0, 1], 0]],
