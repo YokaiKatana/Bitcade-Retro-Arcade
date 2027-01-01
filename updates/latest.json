@@ -1,8 +1,8 @@
 {
-  "version": "1.21.0",
-  "file": "games-1.21.0.pack",
-  "sha256": "6d99f2e26cd14a1b613cb3dcc8cb8c4327ff6b719be8378bc12c900a3c1ca9bf",
-  "size": 813553,
+  "version": "1.22.0",
+  "file": "games-1.22.0.pack",
+  "sha256": "23fa85789cd201969311df06f96cd4575afef8a69856f3a32829dd8c7e234170",
+  "size": 878958,
   "minRuntime": "1.0.0",
-  "notes": "NOW CALLED MEGA BIT ARCADE!"
+  "notes": "NEW GAME: FROGS OF WAR!"
 }

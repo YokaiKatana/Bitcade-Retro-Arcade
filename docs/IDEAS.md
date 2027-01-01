@@ -24,3 +24,5 @@ Done in 1.15: Drill Down (Mr. Driller). First version.
 Done in 1.18: Deep Trouble (Manic Miner). First version.
 
 Done in 1.19: Fly the Coop (Chuckie Egg), Bubble Buddies (Bubble Bobble), Paper Round (Paperboy), Roly Poly (Marble Madness), Sports Day (Track & Field). First versions.
+
+Done in 1.22: Frogs of War (Metal Slug), mission one. Still to come: more missions, with the Bath Tub that floats and the Iron Frog that jumps.

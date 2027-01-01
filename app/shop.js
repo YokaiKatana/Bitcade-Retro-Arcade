@@ -2,6 +2,7 @@
 // Made by packaging/shop.py
 window.BITCADE_SHOP = [
 {"id": "kart", "name": "SUPER BIT KART", "short": "KART", "bits": 16, "players": null, "demo": null, "blurb": "BUILD A TRACK, THEN RACE ON IT", "tint": ["#e83040", "#981830", "#ff9088"]},
+{"id": "frogs", "name": "FROGS OF WAR", "short": "FROGS", "bits": 16, "players": 2, "demo": true, "blurb": "JELLIES HAVE TAKEN THE SEASIDE. RUDE! 1 OR 2 PLAYERS", "tint": ["#a05030", "#502018", "#f8d080"]},
 {"id": "nebula", "name": "NEBULA RUN", "short": "NEBULA", "bits": 16, "players": null, "demo": null, "blurb": "SHOOT THINGS, SHOP FOR BIGGER GUNS", "tint": ["#6838b8", "#402080", "#c090f8"]},
 {"id": "blocks", "name": "BLOCK DROP", "short": "BLOCKS", "bits": 16, "players": 2, "demo": null, "blurb": "FILL ROWS, SPIN T'S, STAY ALIVE", "tint": ["#d05088", "#902858", "#ffb0d0"]},
 {"id": "snake", "name": "CABLE SNAKE", "short": "SNAKE", "bits": 16, "players": null, "demo": null, "blurb": "EAT THE PLUGS, FIND THE SOCKET", "tint": ["#409828", "#205810", "#b0f070"]},

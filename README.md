@@ -1,6 +1,6 @@
 # Mega Bit Arcade
 
-Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Sixty-one games, one wall of televisions, no quarters needed.
+Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Sixty-two games, one wall of televisions, no quarters needed.
 
 ![The television wall](docs/wall.png)
 
@@ -14,6 +14,7 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 | Hop It! | Cable Snake |
 | | Brick Buster |
 | | Rock Drift |
+| | Frogs of War (run and gun, 1 or 2 players, first mission) |
 | | Bit Bros |
 | | Sunset Sprint |
 | | Bubble Blaster |
