@@ -1,8 +1,8 @@
 {
-  "version": "1.25.1",
-  "file": "games-1.25.1.pack",
-  "sha256": "3e2ba733feef0ad2abbee5d52fe48fdab9206b93fcfbb7b8867028bbae022210",
-  "size": 940246,
+  "version": "1.25.2",
+  "file": "games-1.25.2.pack",
+  "sha256": "f28f2cc475d99cdd3d80a88e2e4109459c73912c9eb7c80a71919326fecd18e8",
+  "size": 940285,
   "minRuntime": "1.0.0",
-  "notes": "BIT BROS: BIT JUMPS HIGHER NOW"
+  "notes": "BIT BROS: NO MORE ROOF RESTARTS"
 }
