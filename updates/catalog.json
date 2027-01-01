@@ -1,11 +1,11 @@
 {
- "version": "1.24.0",
+ "version": "1.25.0",
  "minRuntime": "1.3.0",
- "notes": "BIT BROS: TRY THE NEW BOOTS",
+ "notes": "BIT BROS: A WHOLE NEW WORLD",
  "core": {
-  "file": "parts/core-95259e8dd1.pack",
-  "sha256": "95259e8dd158f4cb406f22eaec68e0c54759d89e18306145c8a814c952ae5e0e",
-  "size": 262515
+  "file": "parts/core-aa2982595e.pack",
+  "sha256": "aa2982595e94d674ea9bed1ae8eb389408a1a5856f7747ca5cfa14d2000935d3",
+  "size": 262482
  },
  "games": {
   "kart": {
@@ -69,9 +69,9 @@
    "size": 7443
   },
   "puddle": {
-   "file": "parts/puddle-621e9171b5.pack",
-   "sha256": "621e9171b5dee5ee00f4f2073fe26808303511e090ff9e989346b46bd69f06f4",
-   "size": 15975
+   "file": "parts/puddle-8331964f13.pack",
+   "sha256": "8331964f13a43984601f45cb20e1ee55f8ec67fcc812c8b9903b0379bc059e35",
+   "size": 34030
   },
   "sunset": {
    "file": "parts/sunset-d3e9a571f7.pack",

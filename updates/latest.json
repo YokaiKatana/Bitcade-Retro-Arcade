@@ -1,8 +1,8 @@
 {
-  "version": "1.24.0",
-  "file": "games-1.24.0.pack",
-  "sha256": "421ede1d2727d92d3369c52c5df2b44adc3a43b6dcac26a97530df252ac6a877",
-  "size": 923314,
+  "version": "1.25.0",
+  "file": "games-1.25.0.pack",
+  "sha256": "a654b9c5756f116ca38f058142329e5f5f73083b5ba78fe9a1bde71ef663c528",
+  "size": 940124,
   "minRuntime": "1.0.0",
-  "notes": "BIT BROS: TRY THE NEW BOOTS"
+  "notes": "BIT BROS: A WHOLE NEW WORLD"
 }

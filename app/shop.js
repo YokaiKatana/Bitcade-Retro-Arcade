@@ -13,7 +13,7 @@ window.BITCADE_SHOP = [
 {"id": "jelly", "name": "JELLIES FROM SPACE", "short": "JELLIES", "bits": 8, "players": null, "demo": null, "blurb": "WOBBLY THINGS FROM OUTER SPACE", "tint": ["#a010a0", "#580058", "#f8a0f8"]},
 {"id": "duck", "name": "HOP IT!", "short": "HOP IT!", "bits": 8, "players": null, "demo": null, "blurb": "FIVE TRIPS, ONE ROAD, NO BRAKES", "tint": ["#d0a000", "#806000", "#fff080"]},
 {"id": "rocks", "name": "ROCK DRIFT", "short": "ROCKS", "bits": 16, "players": null, "demo": null, "blurb": "SPIN, THRUST, SMASH SPACE ROCKS", "tint": ["#806048", "#483028", "#d8b898"]},
-{"id": "puddle", "name": "BIT BROS", "short": "BIT BROS", "bits": 16, "players": null, "demo": null, "blurb": "BRAND NEW BOOTS. DO NOT GET THEM WET", "tint": ["#38a040", "#1c6028", "#a0f080"]},
+{"id": "puddle", "name": "BIT BROS", "short": "BIT BROS", "bits": 16, "players": null, "demo": null, "blurb": "NEW BOOTS. HUNGRY FROG. MIND THE JELLIES", "tint": ["#38a040", "#1c6028", "#a0f080"]},
 {"id": "sunset", "name": "SUNSET SPRINT", "short": "SUNSET", "bits": 16, "players": null, "demo": null, "blurb": "FIVE STAGES, ONE TANK, NO SPEED LIMIT", "tint": ["#e06030", "#883020", "#ffc070"]},
 {"id": "bubble", "name": "BUBBLE BLASTER", "short": "BUBBLES", "bits": 16, "players": null, "demo": null, "blurb": "MATCH THREE AND LET THEM DROP", "tint": ["#2080c0", "#104870", "#90d8ff"]},
 {"id": "tanks", "name": "TIN CAN TANKS", "short": "TANKS", "bits": 16, "players": null, "demo": null, "blurb": "GUARD THE STAR FROM THE TOY BOX", "tint": ["#c84030", "#702018", "#ff9080"]},

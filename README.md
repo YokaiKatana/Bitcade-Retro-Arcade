@@ -16,7 +16,7 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 | | Rock Drift |
 | | Frogs of War (run and gun, 1 or 2 players, first mission) |
 | | Mind the Ducks (twenty levels of daft ducklings and digging) |
-| | Bit Bros |
+| | Bit Bros (start little, grow big: world one, four levels) |
 | | Sunset Sprint |
 | | Bubble Blaster |
 | Jet Set Bit | Tin Can Tanks |
