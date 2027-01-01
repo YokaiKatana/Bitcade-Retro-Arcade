@@ -1,8 +1,8 @@
 {
-  "version": "1.22.0",
-  "file": "games-1.22.0.pack",
-  "sha256": "23fa85789cd201969311df06f96cd4575afef8a69856f3a32829dd8c7e234170",
-  "size": 878958,
+  "version": "1.22.1",
+  "file": "games-1.22.1.pack",
+  "sha256": "024c762acd68a5ddef1158eeeee839445bb5687defecdc6d0964c9f4376b496f",
+  "size": 880224,
   "minRuntime": "1.0.0",
-  "notes": "NEW GAME: FROGS OF WAR!"
+  "notes": "FROGS OF WAR: EASIER, AND CONTINUES"
 }

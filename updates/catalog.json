@@ -1,11 +1,11 @@
 {
- "version": "1.22.0",
+ "version": "1.22.1",
  "minRuntime": "1.3.0",
- "notes": "NEW GAME: FROGS OF WAR!",
+ "notes": "FROGS OF WAR: EASIER, AND CONTINUES",
  "core": {
-  "file": "parts/core-acc5ee59f1.pack",
-  "sha256": "acc5ee59f15f04f2b19d80853711d3fa746e24df7d888916cd5a1d2a644b83e1",
-  "size": 259267
+  "file": "parts/core-1e9dd21e3f.pack",
+  "sha256": "1e9dd21e3fd399ffb9a71997ecf6cbcd9502544ed0ef7859a4b29ea89927e856",
+  "size": 259363
  },
  "games": {
   "kart": {
@@ -14,9 +14,9 @@
    "size": 120029
   },
   "frogs": {
-   "file": "parts/frogs-fc84a3bd64.pack",
-   "sha256": "fc84a3bd64835af1eccae5b38e5fcb74469c433af0c62a699bf7424f0f584662",
-   "size": 62038
+   "file": "parts/frogs-c18cadae87.pack",
+   "sha256": "c18cadae877925bb73b8575d332fa7d892f565c1a2dc60ad760f5602057a30c4",
+   "size": 63213
   },
   "nebula": {
    "file": "parts/nebula-b1088b9443.pack",
