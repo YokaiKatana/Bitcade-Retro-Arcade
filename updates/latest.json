@@ -1,8 +1,8 @@
 {
-  "version": "1.16.1",
-  "file": "games-1.16.1.pack",
-  "sha256": "8d313105c7e5191d58fbab404f2f8e2d24bd4f5eea81da6bd70d775bf3e7891f",
-  "size": 764502,
+  "version": "1.17.0",
+  "file": "games-1.17.0.pack",
+  "sha256": "33056fd3bfb775167958ead864be58b88537111da99cc13af264daaf24e1acc1",
+  "size": 765034,
   "minRuntime": "1.0.0",
-  "notes": "RED FRAMES ON DEMOS"
+  "notes": "BIT IS THE STAR NOW"
 }
