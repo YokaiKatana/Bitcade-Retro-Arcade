@@ -1,8 +1,8 @@
 {
-  "version": "1.25.0",
-  "file": "games-1.25.0.pack",
-  "sha256": "a654b9c5756f116ca38f058142329e5f5f73083b5ba78fe9a1bde71ef663c528",
-  "size": 940124,
+  "version": "1.25.1",
+  "file": "games-1.25.1.pack",
+  "sha256": "3e2ba733feef0ad2abbee5d52fe48fdab9206b93fcfbb7b8867028bbae022210",
+  "size": 940246,
   "minRuntime": "1.0.0",
-  "notes": "BIT BROS: A WHOLE NEW WORLD"
+  "notes": "BIT BROS: BIT JUMPS HIGHER NOW"
 }
