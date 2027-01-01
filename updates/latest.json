@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "file": "games-1.13.0.pack",
-  "sha256": "ef2df1aab8770adcca323ce4223073cfe2f210bf11eb40420e9139f5096a83a2",
-  "size": 685295,
+  "version": "1.14.0",
+  "file": "games-1.14.0.pack",
+  "sha256": "83e1dfa1b8a8f3860e82aa7f7e5f2a49fd84f8c4ed444962a4907bbe1d6e46c9",
+  "size": 744431,
   "minRuntime": "1.0.0",
-  "notes": "NEW MENUS, AND THEMES FOR EVERY OCCASION"
+  "notes": "SIX NEW GAMES"
 }

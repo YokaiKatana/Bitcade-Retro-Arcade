@@ -2,7 +2,7 @@
 // Every game and the files it is made of, in the order the televisions stand on the wall.
 // In the installed app each line is one download. Files in more than one line come with both.
 const PARTS = [["kart", "kart"], ["nebula", "nebula_art nebula_kit nebula"], ["blocks", "blocks"], ["snake", "snake"], ["bricks", "bricks"], ["robo", "robo"], ["dust", "dust"], ["jelly", "jelly"], ["duck", "duck"], ["rocks", "rocks"], ["puddle", "puddle"], ["sunset", "sunset"], ["bubble", "bubble"], ["tanks", "tanks"], ["rover", "rover"], ["jungle", "bramble_art bramble_kit jungle"], ["bramble", "bramble_art bramble_kit bramble"], ["moonfrog", "bramble_art moonfrog"], ["bomb", "buddies_foes bomb"],
-  ...("pinball fishing mole claw crate golf towers scrap dungeon pong lander chopper umbrella bugs trails sky flap ski ladder gallery hills hockey eggs bop beat copycat pairs mines double gems slime patience four flip pipes").split(" ").map(id => [id, id])];
+  ...("pinball fishing mole claw crate golf towers scrap dungeon pong lander chopper umbrella bugs trails sky flap ski ladder gallery hills hockey eggs bop beat copycat pairs mines double gems slime patience four flip pipes grotto hop feather snip stack sheep").split(" ").map(id => [id, id])];
 const Parts = {
   loaded: new Set(), cupboard: {}, at: id => { const i = PARTS.findIndex(p => p[0] === id); return i < 0 ? 999 : i; }, src: f => `games/${f}.js?v=${window.BITCADE_VERSION}`,
   files: id => (PARTS.find(p => p[0] === id)?.[1] || "").split(" ").filter(Boolean), tidy() { GAMES.sort((a, b) => Parts.at(a.id) - Parts.at(b.id)); },

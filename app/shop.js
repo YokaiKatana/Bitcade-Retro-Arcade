@@ -54,5 +54,11 @@ window.BITCADE_SHOP = [
 {"id": "patience", "name": "SOLITAIRE", "short": "CARDS", "bits": 16, "players": null, "demo": true, "blurb": "ONE MORE GO, THEN BED", "tint": ["#288050", "#104028", "#a0e8c0"]},
 {"id": "four", "name": "FOUR IN A ROW", "short": "FOUR", "bits": 8, "players": 2, "demo": true, "blurb": "DROP, BLOCK, GLOAT. 1 OR 2 PLAYERS", "tint": ["#2058d0", "#102868", "#90b8ff"]},
 {"id": "flip", "name": "FLIP SIDE", "short": "FLIP", "bits": 16, "players": 2, "demo": true, "blurb": "TRAP THEM AND THEY CHANGE SIDES", "tint": ["#308060", "#103828", "#a0f0d0"]},
-{"id": "pipes", "name": "LEAKY PIPES", "short": "PIPES", "bits": 16, "players": null, "demo": true, "blurb": "BUILD IT BEFORE THE GOO GETS THERE", "tint": ["#40a0a0", "#185050", "#a0f8f0"]}
+{"id": "pipes", "name": "LEAKY PIPES", "short": "PIPES", "bits": 16, "players": null, "demo": true, "blurb": "BUILD IT BEFORE THE GOO GETS THERE", "tint": ["#40a0a0", "#185050", "#a0f8f0"]},
+{"id": "grotto", "name": "GEM GROTTO", "short": "GROTTO", "bits": 8, "players": null, "demo": true, "blurb": "DIG FOR GEMS. DON'T LOOK UP", "tint": ["#a86020", "#583008", "#80f0ff"]},
+{"id": "hop", "name": "HOP TO THE TOP", "short": "HOP", "bits": 16, "players": null, "demo": true, "blurb": "PAINT EVERY CUBE, ONE HOP AT A TIME", "tint": ["#a050d8", "#582080", "#f8d838"]},
+{"id": "feather", "name": "FEATHER FIGHT", "short": "FEATHER", "bits": 8, "players": 2, "demo": true, "blurb": "FLAP HIGHER THAN THE OTHER BIRD. 1 OR 2 PLAYERS", "tint": ["#e04848", "#802030", "#f8d838"]},
+{"id": "snip", "name": "SNIP!", "short": "SNIP", "bits": 16, "players": null, "demo": true, "blurb": "CUT OUT THE DARK TO FIND THE PICTURE", "tint": ["#30a890", "#185848", "#a0ffe0"]},
+{"id": "stack", "name": "STACK SHACK", "short": "STACK", "bits": 8, "players": null, "demo": true, "blurb": "GIANT BURGERS. VERY CROSS SAUSAGES", "tint": ["#e07830", "#803810", "#fff0a0"]},
+{"id": "sheep", "name": "SHEEP SAVER", "short": "SHEEP", "bits": 16, "players": null, "demo": true, "blurb": "SAUCERS ARE AFTER THE FLOCK. BAA!", "tint": ["#40a0e0", "#185088", "#c8ff80"]}
 ];

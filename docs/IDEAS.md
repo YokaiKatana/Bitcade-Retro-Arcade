@@ -9,10 +9,12 @@ Each one would be its own game, with new names, characters, maps, art and music.
 - **Turn-based battles**, inspired by Advance Wars
 
 ## Home computers
-Manic Miner and Jet Set Willy, Chuckie Egg, Boulder Dash, Lemmings, Paperboy, Skool Daze
+Manic Miner and Jet Set Willy, Chuckie Egg, Lemmings, Paperboy, Skool Daze
 
 ## Arcade
-Bubble Bobble, Q*bert, Joust, Defender, Qix, BurgerTime, Marble Madness, Track & Field
+Bubble Bobble, Marble Madness, Track & Field
 
 ## Consoles
 Mega Man, Contra, Zelda, Micro Machines, WarioWare
+
+Done in 1.14: Gem Grotto (Boulder Dash), Hop to the Top (Q*bert), Feather Fight (Joust), Snip! (Qix), Stack Shack (BurgerTime), Sheep Saver (Defender). First versions.

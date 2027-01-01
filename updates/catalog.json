@@ -1,11 +1,11 @@
 {
- "version": "1.13.0",
+ "version": "1.14.0",
  "minRuntime": "1.3.0",
- "notes": "NEW MENUS, AND THEMES FOR EVERY OCCASION",
+ "notes": "SIX NEW GAMES",
  "core": {
-  "file": "parts/core-70e3a3ebc5.pack",
-  "sha256": "70e3a3ebc573eac61f8dfb4bc05aedced0c5cf74d46068964b51937eebf5bb9e",
-  "size": 222534
+  "file": "parts/core-4c6c5e860e.pack",
+  "sha256": "4c6c5e860e898476d7adf9919842a1ffc6332d542ea30792881e7cbe76a7ddba",
+  "size": 240712
  },
  "games": {
   "kart": {
@@ -277,6 +277,36 @@
    "file": "parts/pipes-f5287dddf2.pack",
    "sha256": "f5287dddf2f47a1a3999884926f80a527baec50fc21ff360ebe95872b700bbb5",
    "size": 4020
+  },
+  "grotto": {
+   "file": "parts/grotto-453c405998.pack",
+   "sha256": "453c4059989da4a0fba3bf95cb960efa4f98e7ab6a2ffa7d497a428ea2f616f7",
+   "size": 8066
+  },
+  "hop": {
+   "file": "parts/hop-aec440cc9c.pack",
+   "sha256": "aec440cc9c197d5b126cdca2de886a3b1466222cdba79c5f7f23b66193147a14",
+   "size": 7222
+  },
+  "feather": {
+   "file": "parts/feather-758154449a.pack",
+   "sha256": "758154449a21e0cce6b220c1efbfa46b5bce55165b70cb93fddae035880af7d9",
+   "size": 8292
+  },
+  "snip": {
+   "file": "parts/snip-10c68cd0b4.pack",
+   "sha256": "10c68cd0b432dfe2c3207305447bf421016a9695830a0194e8fc9d4905a95b08",
+   "size": 9620
+  },
+  "stack": {
+   "file": "parts/stack-8467495c12.pack",
+   "sha256": "8467495c12e81cde048a030ee495282a29cc47457b9218df1290c96c3bd51a92",
+   "size": 7965
+  },
+  "sheep": {
+   "file": "parts/sheep-51c38f227c.pack",
+   "sha256": "51c38f227c27f663ca3d63f8a0bdd6830fa6076c1591e88f8443a5c8476eaa0e",
+   "size": 8760
   }
  }
 }
