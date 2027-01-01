@@ -1,11 +1,11 @@
 {
- "version": "1.17.0",
+ "version": "1.18.0",
  "minRuntime": "1.3.0",
- "notes": "BIT IS THE STAR NOW",
+ "notes": "DEEP TROUBLE IS OPEN",
  "core": {
-  "file": "parts/core-51ef7cb59c.pack",
-  "sha256": "51ef7cb59c5409667e263e19a1bafe815bcb842325ed65ba8d7306e9e8343062",
-  "size": 246660
+  "file": "parts/core-ad6b0c5e57.pack",
+  "sha256": "ad6b0c5e571bc36af9fac3ba81e551895fa83f550671d3eba7987c20518a632e",
+  "size": 235991
  },
  "games": {
   "kart": {
@@ -98,6 +98,11 @@
    "sha256": "0b0e8867b72af7a106b90bd14157542fdc1517a3a665521aca6c4bce37bac391",
    "size": 21101
   },
+  "deep": {
+   "file": "parts/deep-ff648e8ab4.pack",
+   "sha256": "ff648e8ab45831e91719b91f539b570baac52e9d34b6e538c23e8d453ed31571",
+   "size": 16054
+  },
   "bomb": {
    "file": "parts/bomb-1b9ced4781.pack",
    "sha256": "1b9ced47815cca8360bde5dcf904cf3705800f55a54ca5bdea300aaf396a8bf3",
@@ -118,11 +123,6 @@
    "sha256": "d801e753a65d660ad53f5bb7dd170f2fe75e3fe7446e5488ebab6959133e2845",
    "size": 5627
   },
-  "claw": {
-   "file": "parts/claw-1fa88fce69.pack",
-   "sha256": "1fa88fce691e9836f748de26225f45e20a70e252a49535e49dacfc4dfc69ae87",
-   "size": 3910
-  },
   "crate": {
    "file": "parts/crate-96966f60c9.pack",
    "sha256": "96966f60c904aac1a89fb326cc99d3be3877f65b7f7ffe184f36bbe64a824683",
@@ -137,11 +137,6 @@
    "file": "parts/towers-2340aa4c4d.pack",
    "sha256": "2340aa4c4da8eedb0b32ebd6485541003edccb55098771bdb8e1413561e4074c",
    "size": 5173
-  },
-  "scrap": {
-   "file": "parts/scrap-2adf144cd6.pack",
-   "sha256": "2adf144cd69eea61e34ccc90f0e0835ab46561fe4c970780b44550388da57fb4",
-   "size": 6498
   },
   "dungeon": {
    "file": "parts/dungeon-912eae72b0.pack",
@@ -183,11 +178,6 @@
    "sha256": "78f041ff41d7f7de23dd68510c3997c8cce8f2c384e8db5a638b268f9a91dc8a",
    "size": 2418
   },
-  "flap": {
-   "file": "parts/flap-df6dfb0c3e.pack",
-   "sha256": "df6dfb0c3e061258954114c64c1f6d4e242e7279a07827551c3949c47c4eeb77",
-   "size": 2490
-  },
   "ski": {
    "file": "parts/ski-13b68fbe10.pack",
    "sha256": "13b68fbe1014fcccfe7c72b4b082ef4630a8a952ea1b4f9afca7d2045aebd3d4",
@@ -207,11 +197,6 @@
    "file": "parts/hills-d85775d31b.pack",
    "sha256": "d85775d31b18070e0c0933ca8a454871363f668b7ee4fba0dce9c3cc2fc988dc",
    "size": 4381
-  },
-  "hockey": {
-   "file": "parts/hockey-4b71563817.pack",
-   "sha256": "4b715638172d2e8338cbb220a0cbdb9651d0de75e19189ee5381fc66bbc81aec",
-   "size": 3146
   },
   "eggs": {
    "file": "parts/eggs-f33b66763b.pack",
@@ -233,11 +218,6 @@
    "sha256": "9827b5d711b51765e91f7bd8f274cda1608dc9d510184a144a871d78450895d7",
    "size": 2109
   },
-  "pairs": {
-   "file": "parts/pairs-d4329889b7.pack",
-   "sha256": "d4329889b79742a180080d72ac457b2fc18e0826f184db2a98f28ee5f640277e",
-   "size": 3221
-  },
   "mines": {
    "file": "parts/mines-cb0fcb53c9.pack",
    "sha256": "cb0fcb53c9b4d3332948599afe02e19cb90dd98bb81b4a0feb3cab74af3887e1",
@@ -257,11 +237,6 @@
    "file": "parts/slime-84e1e496ae.pack",
    "sha256": "84e1e496ae48ee9fa81c889931ebe57a936d441c549ec695e1f1bba1136d7af8",
    "size": 4915
-  },
-  "patience": {
-   "file": "parts/patience-f49ee14767.pack",
-   "sha256": "f49ee147677382c5275dda9198121fa02f9cd100b5fd4fb49979ee2e92d67940",
-   "size": 3915
   },
   "four": {
    "file": "parts/four-1736edc2dd.pack",

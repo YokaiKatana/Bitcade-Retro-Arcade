@@ -8,6 +8,7 @@ Each one would be its own game, with new names, characters, maps, art and music.
 - **A big spooky castle to explore**, inspired by Castlevania: Symphony of the Night, one of Matt's favourite games ever
 - **Run and gun with loads of hand-drawn detail**, inspired by Metal Slug. Matt loves the art style: chunky characters, lots of animation, big daft explosions
 - **A rocket pack hero with a sword**, inspired by Rocket Knight Adventures on the Mega Drive
+- **Build your own levels and share them**, inspired by Mario Maker, a separate game next to Puddle Jumper
 - **Turn-based battles**, inspired by Advance Wars
 
 ## Home computers
@@ -22,3 +23,5 @@ Mega Man, Contra, Zelda, Micro Machines, WarioWare
 Done in 1.14: Gem Grotto (Boulder Dash), Hop to the Top (Q*bert), Feather Fight (Joust), Snip! (Qix), Stack Shack (BurgerTime), Sheep Saver (Defender). First versions.
 
 Done in 1.15: Drill Down (Mr. Driller). First version.
+
+Done in 1.18: Deep Trouble (Manic Miner). First version.

@@ -22,16 +22,16 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 | Bramble Hall (a haunted house with three heroes) | Bomb Buddies (battles, teams and an adventure) |
 | Moon Frog (climbing puzzles seen from the corner) | |
 
-Another 35 are in as early demos, marked DEMO on the screen:
+The rest are in as early demos, marked DEMO on the screen:
 
-- **Action:** Pinball Panic, Mole Patrol, Alley Scrap, Dungeon Moggy, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Flap Jack, Downhill Duck, Ladder Larks, Tin Can Alley, Hill Blasters, Air Hockey, Egg Panic, Bop the Mole, Beat Street
-- **Quieter:** Fishing Frenzy, Claw Machine, Crate Mate, Pixel Golf, Copy Cat, Picture Pairs, Mind Your Step, Double Up, Gem Jam, Slime Stack, Solitaire, Four in a Row, Flip Side, Leaky Pipes
+- **Action:** Pinball Panic, Mole Patrol, Dungeon Hopper, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Downhill Bit, Ladder Larks, Tin Can Alley, Hill Blasters, Egg Panic, Bop the Mole, Beat Street
+- **Quieter:** Fishing Frenzy, Crate Mate, Pixel Golf, Copy Frog, Mind Your Step, Double Up, Gem Jam, Slime Stack, Four in a Row, Flip Side, Leaky Pipes
 
-Eleven of them, and Rocket Rover, take 2 or more players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.
+Some of them, and Rocket Rover, take 2 or more players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.
 
 Move along the wall and the television you are on starts playing. The tabs along the top show just some of them:
 keepers, 8-bit, 16-bit, 2 or more players, or demos. C marks a game KEEP, CHANGE or BIN, and
-**Settings, Copy my verdicts** copies the list.
+**Settings, See my verdicts** shows the list.
 
 ## Playing
 

@@ -19,6 +19,7 @@ window.BITCADE_SHOP = [
 {"id": "jungle", "name": "BRAMBLE JUNGLE", "short": "JUNGLE", "bits": 8, "players": null, "demo": null, "blurb": "FIND FOUR STONES IN A JUNGLE FULL OF TEETH", "tint": ["#38a838", "#105010", "#ffff80"]},
 {"id": "bramble", "name": "BRAMBLE HALL", "short": "HALL", "bits": 8, "players": null, "demo": null, "blurb": "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", "tint": ["#4858c8", "#181850", "#ffff80"]},
 {"id": "moonfrog", "name": "MOON FROG", "short": "MOONFROG", "bits": 8, "players": null, "demo": null, "blurb": "A FROG BY DAY. AT NIGHT, SADLY, A PRINCE", "tint": ["#4848c8", "#181850", "#ffff80"]},
+{"id": "deep", "name": "DEEP TROUBLE", "short": "DEEP", "bits": 8, "players": null, "demo": true, "blurb": "FIVE KEYS, ONE DOOR, NOT MUCH AIR", "tint": ["#ff4038", "#801810", "#ffff38"]},
 {"id": "bomb", "name": "BOMB BUDDIES", "short": "BOMB", "bits": 16, "players": 4, "demo": null, "blurb": "BATTLE YOUR MATES OR SAVE THE DAY. 1 TO 4 PLAYERS", "tint": ["#d85028", "#802810", "#ffb080"]},
 {"id": "pinball", "name": "PINBALL PANIC", "short": "PINBALL", "bits": 16, "players": null, "demo": true, "blurb": "KEEP THE SILVER BALL ALIVE", "tint": ["#3048c0", "#182868", "#98b0ff"]},
 {"id": "fishing", "name": "FISHING FRENZY", "short": "FISHING", "bits": 8, "players": null, "demo": true, "blurb": "DOWN PAST THE SHARKS AND BACK", "tint": ["#0068c8", "#003070", "#80c8ff"]},
