@@ -1,11 +1,11 @@
 {
- "version": "1.18.0",
+ "version": "1.19.0",
  "minRuntime": "1.3.0",
- "notes": "DEEP TROUBLE IS OPEN",
+ "notes": "FIVE NEW GAMES",
  "core": {
-  "file": "parts/core-ad6b0c5e57.pack",
-  "sha256": "ad6b0c5e571bc36af9fac3ba81e551895fa83f550671d3eba7987c20518a632e",
-  "size": 235991
+  "file": "parts/core-e1b55804bb.pack",
+  "sha256": "e1b55804bb0d75d649abee344b5a3748a1fb059a41069fab8fbc2c24c8cd475e",
+  "size": 253082
  },
  "games": {
   "kart": {
@@ -102,6 +102,11 @@
    "file": "parts/deep-ff648e8ab4.pack",
    "sha256": "ff648e8ab45831e91719b91f539b570baac52e9d34b6e538c23e8d453ed31571",
    "size": 16054
+  },
+  "coop": {
+   "file": "parts/coop-3f7055f934.pack",
+   "sha256": "3f7055f9340a8a0c69bc7b5bbd13ac0a3ee6b2387bcb999eb2b7a6c0015410d6",
+   "size": 15137
   },
   "bomb": {
    "file": "parts/bomb-1b9ced4781.pack",
@@ -287,6 +292,26 @@
    "file": "parts/drill-788fb3d90c.pack",
    "sha256": "788fb3d90c5fecc371a1164bea6e8d6d909faca0f3039a5491003306b9885d18",
    "size": 14179
+  },
+  "pop": {
+   "file": "parts/pop-a32fdfdaeb.pack",
+   "sha256": "a32fdfdaeb50b857bb241be1ed4ed6134f1e788b98ede5c43f95806d473b191d",
+   "size": 10907
+  },
+  "paper": {
+   "file": "parts/paper-f841ced514.pack",
+   "sha256": "f841ced51466c59367c22e594bd7bac8f3a101e116364293f0e4ac2ed21b092e",
+   "size": 14008
+  },
+  "roly": {
+   "file": "parts/roly-c422a39b77.pack",
+   "sha256": "c422a39b77935e55adaf51a033c72849b878cfaf05cca213c7665efc68c595bf",
+   "size": 10714
+  },
+  "sports": {
+   "file": "parts/sports-6946307a0f.pack",
+   "sha256": "6946307a0f94802e33c37ebcd3bcdb306c68a285e1d10439c526a57c55d6fbfb",
+   "size": 10377
   }
  }
 }

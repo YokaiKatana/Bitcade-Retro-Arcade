@@ -12,10 +12,7 @@ Each one would be its own game, with new names, characters, maps, art and music.
 - **Turn-based battles**, inspired by Advance Wars
 
 ## Home computers
-Manic Miner and Jet Set Willy, Chuckie Egg, Lemmings, Paperboy, Skool Daze
-
-## Arcade
-Bubble Bobble, Marble Madness, Track & Field
+Lemmings, Skool Daze
 
 ## Consoles
 Mega Man, Contra, Zelda, Micro Machines, WarioWare
@@ -25,3 +22,5 @@ Done in 1.14: Gem Grotto (Boulder Dash), Hop to the Top (Q*bert), Feather Fight 
 Done in 1.15: Drill Down (Mr. Driller). First version.
 
 Done in 1.18: Deep Trouble (Manic Miner). First version.
+
+Done in 1.19: Fly the Coop (Chuckie Egg), Bubble Buddies (Bubble Bobble), Paper Round (Paperboy), Roly Poly (Marble Madness), Sports Day (Track & Field). First versions.

@@ -1,8 +1,8 @@
 {
-  "version": "1.18.0",
-  "file": "games-1.18.0.pack",
-  "sha256": "3e641bae8cf1480a22326ff717301a42e8c8178f2cc6ae25d992839bb078735b",
-  "size": 745247,
+  "version": "1.19.0",
+  "file": "games-1.19.0.pack",
+  "sha256": "74146c8ee37c1044b1dbc4db30bc826507292fec99bef2a834b846847ddd6f7d",
+  "size": 810807,
   "minRuntime": "1.0.0",
-  "notes": "DEEP TROUBLE IS OPEN"
+  "notes": "FIVE NEW GAMES"
 }

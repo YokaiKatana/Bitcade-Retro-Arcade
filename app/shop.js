@@ -20,6 +20,7 @@ window.BITCADE_SHOP = [
 {"id": "bramble", "name": "BRAMBLE HALL", "short": "HALL", "bits": 8, "players": null, "demo": null, "blurb": "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", "tint": ["#4858c8", "#181850", "#ffff80"]},
 {"id": "moonfrog", "name": "MOON FROG", "short": "MOONFROG", "bits": 8, "players": null, "demo": null, "blurb": "A FROG BY DAY. AT NIGHT, SADLY, A PRINCE", "tint": ["#4848c8", "#181850", "#ffff80"]},
 {"id": "deep", "name": "DEEP TROUBLE", "short": "DEEP", "bits": 8, "players": null, "demo": true, "blurb": "FIVE KEYS, ONE DOOR, NOT MUCH AIR", "tint": ["#ff4038", "#801810", "#ffff38"]},
+{"id": "coop", "name": "FLY THE COOP", "short": "COOP", "bits": 8, "players": null, "demo": true, "blurb": "TWELVE EGGS, FIVE FLOORS, VERY LONG LEGS", "tint": ["#ffff38", "#807010", "#ff50ff"]},
 {"id": "bomb", "name": "BOMB BUDDIES", "short": "BOMB", "bits": 16, "players": 4, "demo": null, "blurb": "BATTLE YOUR MATES OR SAVE THE DAY. 1 TO 4 PLAYERS", "tint": ["#d85028", "#802810", "#ffb080"]},
 {"id": "pinball", "name": "PINBALL PANIC", "short": "PINBALL", "bits": 16, "players": null, "demo": true, "blurb": "KEEP THE SILVER BALL ALIVE", "tint": ["#3048c0", "#182868", "#98b0ff"]},
 {"id": "fishing", "name": "FISHING FRENZY", "short": "FISHING", "bits": 8, "players": null, "demo": true, "blurb": "DOWN PAST THE SHARKS AND BACK", "tint": ["#0068c8", "#003070", "#80c8ff"]},
@@ -56,5 +57,9 @@ window.BITCADE_SHOP = [
 {"id": "snip", "name": "SNIP!", "short": "SNIP", "bits": 16, "players": null, "demo": true, "blurb": "CUT OUT THE DARK TO FIND THE PICTURE", "tint": ["#30a890", "#185848", "#a0ffe0"]},
 {"id": "stack", "name": "STACK SHACK", "short": "STACK", "bits": 8, "players": null, "demo": true, "blurb": "GIANT BURGERS. VERY CROSS SAUSAGES", "tint": ["#e07830", "#803810", "#fff0a0"]},
 {"id": "sheep", "name": "SHEEP SAVER", "short": "SHEEP", "bits": 16, "players": null, "demo": true, "blurb": "SAUCERS ARE AFTER THE FLOCK. BAA!", "tint": ["#40a0e0", "#185088", "#c8ff80"]},
-{"id": "drill", "name": "DRILL DOWN", "short": "DRILL", "bits": 16, "players": null, "demo": true, "blurb": "DIG DEEP. MIND YOUR HEAD. KEEP BREATHING", "tint": ["#e8a030", "#7c4818", "#fff0a0"]}
+{"id": "drill", "name": "DRILL DOWN", "short": "DRILL", "bits": 16, "players": null, "demo": true, "blurb": "DIG DEEP. MIND YOUR HEAD. KEEP BREATHING", "tint": ["#e8a030", "#7c4818", "#fff0a0"]},
+{"id": "pop", "name": "BUBBLE BUDDIES", "short": "BUDDIES", "bits": 16, "players": 2, "demo": true, "blurb": "TRAP THEM IN BUBBLES AND POP! 1 OR 2 PLAYERS", "tint": ["#40c080", "#187048", "#ffc060"]},
+{"id": "paper", "name": "PAPER ROUND", "short": "PAPER", "bits": 16, "players": null, "demo": true, "blurb": "A WEEK OF PAPERS, DOGS AND BROKEN WINDOWS", "tint": ["#58b048", "#286020", "#f0c038"]},
+{"id": "roly", "name": "ROLY POLY", "short": "ROLY", "bits": 16, "players": null, "demo": true, "blurb": "A FROG, A HAMSTER BALL, A LONG WAY DOWN", "tint": ["#a878f0", "#482880", "#a8e8ff"]},
+{"id": "sports", "name": "SPORTS DAY", "short": "SPORTS", "bits": 16, "players": 2, "demo": true, "blurb": "SIX EVENTS. SORRY ABOUT YOUR KEYS. 1 OR 2 PLAYERS", "tint": ["#e07048", "#883820", "#f8d838"]}
 ];
