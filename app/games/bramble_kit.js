@@ -17,9 +17,9 @@ const NICE = { FAST: ["b", "ZOOMY!"], TOUGH: ["r", "CAN'T TOUCH THIS!"], WOBBLY:
 const JUNGLE_TUNE = { bits: 8, bpm: 138, root: 55, ch: [[0, 3, 7]], bass: "................", lead: ["0.0.3.0.5.3.0...", "0.0.3.5.7-------", "a.a.7.a.c.a.7...", "5.3.5.7.0-------", "c.c.a.c.f.c.a...", "7.7.5.7.a-------", "3.5.7.5.3.2.0.2.", "0-......0-......"], kit: {} };
 const HEROES = ["BIT", "MOGGY", "ROBO"], SECRET = [["robe", "w"], ["hearth", "r"], ["cask", "y"]];
 
-window.brambleGame = part => ({ ...(part ? { id: "bramble", modes: { 0: "LONG TONGUE. FITS IN WARDROBES", 1: "QUICK, WITH YARN. LIKES FIREPLACES", 2: "TOUGH, WITH SPARKS. HIDES IN BARRELS" }, name: "BRAMBLE HALL", short: "HALL", bits: 8, blurb: "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", tint: ["#4858c8", "#181850", "#ffff80"], tune: TUNE, view: [116, 60],
+window.brambleGame = part => ({ ...(part ? { id: "bramble", modes: { 0: "LONG TONGUE. FITS IN WARDROBES", 1: "QUICK, WITH YARN. LIKES FIREPLACES", 2: "TOUGH, WITH SPARKS. HIDES IN BARRELS" }, name: "BATS IN THE ATTIC", short: "BATS", bits: 8, blurb: "SEVENTY ROOMS, THREE KEYS AND A VERY BIG BEAST", tint: ["#4858c8", "#181850", "#ffff80"], tune: TUNE, view: [116, 60],
   how: ["ARROWS   WALK", "BUTTON   ATTACK", "X        MAP", "C        PUT DOWN", "KEEP YOUR CANDLE LIT", "KEYS OPEN THE STAIRS", "THE BEAST HAS LOST", "THREE THINGS..."] }
-  : { id: "jungle", name: "BRAMBLE JUNGLE", short: "JUNGLE", bits: 8, blurb: "FIND FOUR STONES IN A JUNGLE FULL OF TEETH", tint: ["#38a838", "#105010", "#ffff80"], tune: JUNGLE_TUNE, view: [40, 20],
+  : { id: "jungle", name: "BEAST OF BRAMBLE", short: "BEAST", bits: 8, blurb: "FIND FOUR STONES IN A JUNGLE FULL OF TEETH", tint: ["#38a838", "#105010", "#ffff80"], tune: JUNGLE_TUNE, view: [40, 20],
   how: ["ARROWS   WALK", "BUTTON   TONGUE", "X        MAP", "FIND FOUR CARVED", "STONES, THEN THE GATE", "FLOWERS DO THINGS.", "SOME ARE NICE.", "RUN FROM THE BEAST!"] }), skip: 420,
   snd: { ...ALWAYS, ...SETS[1] },
   make(o = {}) {
@@ -96,7 +96,7 @@ window.brambleGame = part => ({ ...(part ? { id: "bramble", modes: { 0: "LONG TO
     function die() { S.dead = 130; S.lives--; Snd.fx("die"); S.fx.burst(S.x, S.y - 8, [Z[HERO1.c], Z.y, Z.w], 34, 2.6, 46); S.hats ??= []; S.hats.push([S.part, S.room, S.x, S.y]); }
 
     S.update = c => {
-      S.t++; S.fx.update(); if (S.t === 1) { if (!demo) { Snd.play(null); Snd.mine(kit); } arrive(); tell(part ? "THE DOOR SLAMS SHUT!" : "BRAMBLE JUNGLE", "y", 120); } if (S.msg && !--S.msg[2]) S.msg = null; if (S.shake) S.shake--;
+      S.t++; S.fx.update(); if (S.t === 1) { if (!demo) { Snd.play(null); Snd.mine(kit); } arrive(); tell(part ? "THE DOOR SLAMS SHUT!" : "BEAST OF BRAMBLE", "y", 120); } if (S.msg && !--S.msg[2]) S.msg = null; if (S.shake) S.shake--;
       if (S.home) { if (!--S.home) { S.won = true; S.say = part ? "HOME AT LAST!" : "OUT OF THE WOODS!"; S.over = true; } return; } if (S.dead) { if (!--S.dead) { if (S.lives < 1) { S.over = true; return; } S.candle = 100; S.hp = [3, 2, 1][skill]; S.boost = null; S.sleep = 0; S.x = S.x0; S.y = S.y0; S.safe = 130; S.foes = []; S.pops = []; if (beast.room === S.room && !S.calm) { beast.room = far(); beast.away = 500; } if (clank.room === S.room) clank.room = DOORMAT === S.room ? 13 : DOORMAT; } return; }
       if (c.hit.b) { S.map = !S.map; Snd.fx("map"); } if (S.map) { if (c.hit.a || c.hit.c) S.map = false; return; } if (S.safe) S.safe--; if (S.boost && !--S.boostT) S.boost = null; const r = here();
       if (part) S.candle -= 100 / (60 * [280, 220, 160][skill]); if (part && S.candle < 22 && S.t % 90 === 0) Snd.fx("low"); if (S.candle <= 0) { S.candle = 0; return die(); }

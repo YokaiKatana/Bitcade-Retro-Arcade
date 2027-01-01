@@ -1,5 +1,5 @@
 "use strict";
-// ROCKET ROVER: a space dog, a rocket in bits and a sky full of nuisances. A love letter to the rubber-keyed computer.
+// JET SET BIT: a space dog, a rocket in bits and a sky full of nuisances. A love letter to the rubber-keyed computer.
 {
 const Z = { k: "#000000", b: "#0000ff", r: "#ff0000", m: "#ff00ff", g: "#00ff00", c: "#00ffff", y: "#ffff00", w: "#ffffff", B: "#0000d7", R: "#d70000", M: "#d700d7", G: "#00d700", C: "#00d7d7", Y: "#d7d700", W: "#d7d7d7" };
 const HUE = ["#ffffff", "#ffff00", "#00ffff", "#00ff00", "#ff00ff", "#ff0000"], PAD = 224, GR = 168, PH = 16;
@@ -26,7 +26,7 @@ const POP = ["......cc...... ...c.cccc.c... ..cccccccccc.. .ccccwwwwcccc. ccccww
 const FUEL = spr(".mmmmmmmmmmmmmmm. mmmmmmmmmmmmmmmmm mkkkmkmkmkkkmkmmm mkmmmkmkmkmmmkmmm mkkmmkmkmkkmmkmmm mkmmmkmkmkmmmkmmm mkmmmkkkmkkkmkkkm mmmmmmmmmmmmmmmmm .mmmmmmmmmmmmmmm. ..kk.........kk.. .mmmm.......mmmm.", Z), LOOT = [["..cccccc.. .cwwcccck. cwwccccckk cccccccckk kkkkkkkkkk .ccccccck. ..ccccck.. ...ccck... ....ck....", 250], [".........yyyy. .......yyyyyyy .yyyyyyyyyyyy. yywwyyyyyyyyYY yyyyyyyyyyyYYY YYYYYYYYYYYYY.", 250], ["yyyyyyyyyy ykyyyyyyky ykywyyyyky .yywyyyyy. ..yyyyyy.. ...yyyy... ....yy.... ....yy.... ..yyyyyy..", 250], [".ww.....ww. wwww...wwww wwwwwwwwwww .wwwwwwwww. wwwwwwwwwww wwww...wwww .ww.....ww.", 500]].map(([m, v]) => [spr(m, Z), v]), CAP = [["S", "#00ffff"], ["R", "#ff0000"], ["1", "#00ff00"]].map(([l, c]) => bake(15, 13, q => { rect(q, c, 1, 0, 13, 13); rect(q, c, 0, 1, 15, 11); rect(q, "#000000", 2, 2, 11, 9); text(q, l, 5, 3, c); }));
 // Where the ledges float: x, y, width. The ground is always there.
 const LAND = [[[36, 74, 56], [132, 100, 40], [262, 58, 52]], [[20, 100, 48], [110, 62, 56], [268, 92, 48]], [[52, 56, 40], [66, 116, 40], [150, 86, 32], [272, 66, 44]], [[8, 82, 40], [92, 112, 32], [140, 58, 36], [280, 104, 36]]], WORLD = [["#00d700", "#ffff00"], ["#ff00ff", "#0000ff"], ["#00ffff", "#ffffff"], ["#ffff00", "#ff0000"]];
-game({ id: "rover", name: "ROCKET ROVER", short: "ROVER", bits: 8, players: 2, blurb: "BUILD IT, FUEL IT, BLAST OFF. 1 OR 2 PLAYERS", tint: ["#2030d8", "#000078", "#70d0ff"], view: [120, 60], skip: 500,
+game({ id: "rover", name: "JET SET BIT", short: "JET SET", bits: 8, players: 2, blurb: "BUILD IT, FUEL IT, BLAST OFF. 1 OR 2 PLAYERS", tint: ["#2030d8", "#000078", "#70d0ff"], view: [120, 60], skip: 500,
   tune: { bpm: 128, root: 50, ch: [[0, 3, 7], [-2, 2, 5], [-4, 0, 3], [-5, -1, 2]], bass: "r...r.r.r...r.o.", lead: ["0...7.......3...", "5...a.......2...", "3...8...7...3...", "2...7...b......."] },
   how: ["LEFT RIGHT  FLY", "UP      JET PACK", "DOWN    HOVER", "HOLD BUTTON TO ZAP", "", "STACK THE ROCKET", "THEN DROP IN 6 FUEL", "CLIMB IN AND GO!"],
   make(o = {}) {

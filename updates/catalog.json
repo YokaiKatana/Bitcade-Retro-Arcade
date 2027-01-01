@@ -1,17 +1,17 @@
 {
- "version": "1.19.0",
+ "version": "1.20.0",
  "minRuntime": "1.3.0",
- "notes": "FIVE NEW GAMES",
+ "notes": "NEW NAMES, KING KAIJU AND BITTY",
  "core": {
-  "file": "parts/core-e1b55804bb.pack",
-  "sha256": "e1b55804bb0d75d649abee344b5a3748a1fb059a41069fab8fbc2c24c8cd475e",
-  "size": 253082
+  "file": "parts/core-9945e7ec97.pack",
+  "sha256": "9945e7ec97fbfdc73d635cb6809e4d3f3ac360665f82b9dd01283048fd3d927b",
+  "size": 254647
  },
  "games": {
   "kart": {
-   "file": "parts/kart-6f82fd5743.pack",
-   "sha256": "6f82fd5743c7513c8d3947bd99afadf6ce96fb317957699f10b778db35acd901",
-   "size": 120032
+   "file": "parts/kart-8238801ab3.pack",
+   "sha256": "8238801ab33fc5f948683b20fa35815bad9963e982930a9297faba2fb23d15a4",
+   "size": 120029
   },
   "nebula": {
    "file": "parts/nebula-b1088b9443.pack",
@@ -39,19 +39,19 @@
    "size": 7031
   },
   "dust": {
-   "file": "parts/dust-d104b0b401.pack",
-   "sha256": "d104b0b401f6ce2b98c85ac0517369a62dd2ec4193797efb3ab76512cc126f36",
-   "size": 6853
+   "file": "parts/dust-3fdc24b164.pack",
+   "sha256": "3fdc24b164c73dbd5298c72e172dd8e5c2f802fa31c394df3c4e61ca0831aea7",
+   "size": 6868
   },
   "jelly": {
-   "file": "parts/jelly-72e838bd7f.pack",
-   "sha256": "72e838bd7f57385f5f424aef02987448c9e3db3f830797729657cc6e6b0e1063",
-   "size": 6869
+   "file": "parts/jelly-ffb5392ee9.pack",
+   "sha256": "ffb5392ee98ac632bda4899045c408fafcaca10eb4bd6b693700a7691f7f88cd",
+   "size": 6910
   },
   "duck": {
-   "file": "parts/duck-a72fe360d1.pack",
-   "sha256": "a72fe360d1583fbb06bb3d50365f2a1ce45c5363c880c06c239df760026b7a47",
-   "size": 6994
+   "file": "parts/duck-41f9fa6c00.pack",
+   "sha256": "41f9fa6c0058985173d8635c08987e0f9f78df1be3643c01b192d6b11a0e02a3",
+   "size": 6995
   },
   "rocks": {
    "file": "parts/rocks-c531b79499.pack",
@@ -59,9 +59,9 @@
    "size": 7443
   },
   "puddle": {
-   "file": "parts/puddle-41d994d3a4.pack",
-   "sha256": "41d994d3a4920dbdc5758f899628457606fb2f9150bacd37e9a05df9c99f8e48",
-   "size": 12790
+   "file": "parts/puddle-ace9efc091.pack",
+   "sha256": "ace9efc09163a45835bba4cf1c543219f2d7ee464111a89ec680a5cc55a3fe9e",
+   "size": 12822
   },
   "sunset": {
    "file": "parts/sunset-d3e9a571f7.pack",
@@ -69,9 +69,9 @@
    "size": 11112
   },
   "bubble": {
-   "file": "parts/bubble-5521e7b55e.pack",
-   "sha256": "5521e7b55ea07ee18a3096f744307552433b06a5535c32282b2079745520ad27",
-   "size": 7927
+   "file": "parts/bubble-1f0e486706.pack",
+   "sha256": "1f0e48670634b0756063ec35c23ae9f59d574e2279026fa55d0a3a6e9300b9b1",
+   "size": 7966
   },
   "tanks": {
    "file": "parts/tanks-8661a76573.pack",
@@ -79,34 +79,34 @@
    "size": 9905
   },
   "rover": {
-   "file": "parts/rover-4fb090b55e.pack",
-   "sha256": "4fb090b55ed2e85b30e7b76a2884f3c64a132719e2d82b9f3cd55317de6d2bee",
-   "size": 12701
+   "file": "parts/rover-9cccd81f72.pack",
+   "sha256": "9cccd81f72dedbc42ff361d9a6b90e48ace4250edb3056cfded888409ba33417",
+   "size": 12677
   },
   "jungle": {
-   "file": "parts/jungle-6962f3ea03.pack",
-   "sha256": "6962f3ea0301e7a13925fd5f7f5c8a1be47ba00544c09ad114283b4e749466fc",
-   "size": 31322
+   "file": "parts/jungle-f7584cd0d9.pack",
+   "sha256": "f7584cd0d96799e747d347c18919fda3e458546a7b96ccdc89e137c3651521e9",
+   "size": 31331
   },
   "bramble": {
-   "file": "parts/bramble-d56c701981.pack",
-   "sha256": "d56c701981823c5826a515202c25385f14480e72e120489e0d064117b52cb5b3",
-   "size": 31278
+   "file": "parts/bramble-1a547c3b51.pack",
+   "sha256": "1a547c3b517e6cbdced309a72b309f2f5b7724ed1c4e1ca337355e0fc6f78f10",
+   "size": 31286
   },
   "moonfrog": {
-   "file": "parts/moonfrog-0b0e8867b7.pack",
-   "sha256": "0b0e8867b72af7a106b90bd14157542fdc1517a3a665521aca6c4bce37bac391",
-   "size": 21101
+   "file": "parts/moonfrog-adfaa86739.pack",
+   "sha256": "adfaa86739c88c68b74b34d3d27c40d69e45b895b297cb5b38e79d88bbe7dd12",
+   "size": 21121
   },
   "deep": {
-   "file": "parts/deep-ff648e8ab4.pack",
-   "sha256": "ff648e8ab45831e91719b91f539b570baac52e9d34b6e538c23e8d453ed31571",
-   "size": 16054
+   "file": "parts/deep-fc99eaf33d.pack",
+   "sha256": "fc99eaf33d084eb7d63bd36d580ab4ec1b46ebf947c8c797434c63f9032e6127",
+   "size": 16097
   },
   "coop": {
-   "file": "parts/coop-3f7055f934.pack",
-   "sha256": "3f7055f9340a8a0c69bc7b5bbd13ac0a3ee6b2387bcb999eb2b7a6c0015410d6",
-   "size": 15137
+   "file": "parts/coop-fa1de646ea.pack",
+   "sha256": "fa1de646ea4ca38c61ea4dc4ef78c3ef7a547b5cc99f39cac9cdd7197223bdc6",
+   "size": 15147
   },
   "bomb": {
    "file": "parts/bomb-1b9ced4781.pack",
@@ -119,19 +119,19 @@
    "size": 4410
   },
   "fishing": {
-   "file": "parts/fishing-f6af0812c7.pack",
-   "sha256": "f6af0812c7a00107291cba644ceb87fb51edc73beb6c6e786ebeca7741023051",
-   "size": 3736
+   "file": "parts/fishing-dffca9aef7.pack",
+   "sha256": "dffca9aef77a8183a4c7ebeae5518e06e9c737846f9c5f0fa4a608383b861467",
+   "size": 3721
   },
   "mole": {
-   "file": "parts/mole-d801e753a6.pack",
-   "sha256": "d801e753a65d660ad53f5bb7dd170f2fe75e3fe7446e5488ebab6959133e2845",
-   "size": 5627
+   "file": "parts/mole-73e4ac0f41.pack",
+   "sha256": "73e4ac0f41436133a90baad0d2bc7fb6d6a02d7061cede36d67c63dd0312ad98",
+   "size": 5535
   },
   "crate": {
-   "file": "parts/crate-96966f60c9.pack",
-   "sha256": "96966f60c904aac1a89fb326cc99d3be3877f65b7f7ffe184f36bbe64a824683",
-   "size": 3757
+   "file": "parts/crate-1a5e9bd1a5.pack",
+   "sha256": "1a5e9bd1a5d692d942b220bbcd1b3b7cf078fa0e7232b25e269620b6b2135366",
+   "size": 3776
   },
   "golf": {
    "file": "parts/golf-68980abea8.pack",
@@ -139,9 +139,9 @@
    "size": 5252
   },
   "towers": {
-   "file": "parts/towers-2340aa4c4d.pack",
-   "sha256": "2340aa4c4da8eedb0b32ebd6485541003edccb55098771bdb8e1413561e4074c",
-   "size": 5173
+   "file": "parts/towers-a6fd2c5d00.pack",
+   "sha256": "a6fd2c5d00e4182a6ac190852ba1172c46d37cde6102f6c3aca72a0b718cb285",
+   "size": 5214
   },
   "dungeon": {
    "file": "parts/dungeon-912eae72b0.pack",
@@ -149,34 +149,34 @@
    "size": 8423
   },
   "pong": {
-   "file": "parts/pong-e1b8c225f9.pack",
-   "sha256": "e1b8c225f9e86d70bb0d456de981ad554f94859fccf03899277120a1633a1a85",
-   "size": 2246
+   "file": "parts/pong-a7894a960a.pack",
+   "sha256": "a7894a960ab76dabf87407709b253bdf874196d806772b2050c8a6f98d4557fb",
+   "size": 2254
   },
   "lander": {
-   "file": "parts/lander-599d944a41.pack",
-   "sha256": "599d944a4137824d0f2296c7754c3c4d7a66c2d7d0617d29a1fb06bd09c26d6d",
-   "size": 2992
+   "file": "parts/lander-8458ea864a.pack",
+   "sha256": "8458ea864ae79cbe8d313d629be7b9589264e58b35edc76907019047dd5ba8ec",
+   "size": 3005
   },
   "chopper": {
-   "file": "parts/chopper-d7e8a8b14d.pack",
-   "sha256": "d7e8a8b14d3e494df4fe59c7acb6303fe91ffcc3eea230baf3a8300de76fff30",
-   "size": 4292
+   "file": "parts/chopper-1c5b05e862.pack",
+   "sha256": "1c5b05e8623e02ae79c51f8a1f61b97afcb4e2d1854b4263afd3cc2f617c44c4",
+   "size": 4303
   },
   "umbrella": {
-   "file": "parts/umbrella-605886e507.pack",
-   "sha256": "605886e507be3dfb9a0c0e36a318267f469e7ac372d9ffd967317cb256454747",
-   "size": 3028
+   "file": "parts/umbrella-fcb3b63050.pack",
+   "sha256": "fcb3b63050f61d951f17bc5dc73c6931bd0a65277af44702a7cae024be0a8110",
+   "size": 3020
   },
   "bugs": {
-   "file": "parts/bugs-7efddc1750.pack",
-   "sha256": "7efddc1750e6c2bb9af826c2ce30372fbf03f75f411ecc49e70c71d7becf0938",
-   "size": 3257
+   "file": "parts/bugs-558da536d1.pack",
+   "sha256": "558da536d1b6a7c1c2e111cc76681441b9e11d8d93c976383195d43c6fa320ee",
+   "size": 3250
   },
   "trails": {
-   "file": "parts/trails-01feb3f9ea.pack",
-   "sha256": "01feb3f9ea19cae94f0f689b0dee328e6f750aca9bb53470e9d0b12382bcdc78",
-   "size": 2985
+   "file": "parts/trails-4421c7c969.pack",
+   "sha256": "4421c7c96991b64eed0e2349204efb0717729d6bda2a1a5b75720b5f7e4d8f76",
+   "size": 2992
   },
   "sky": {
    "file": "parts/sky-78f041ff41.pack",
@@ -184,14 +184,14 @@
    "size": 2418
   },
   "ski": {
-   "file": "parts/ski-13b68fbe10.pack",
-   "sha256": "13b68fbe1014fcccfe7c72b4b082ef4630a8a952ea1b4f9afca7d2045aebd3d4",
-   "size": 3224
+   "file": "parts/ski-d7383af01c.pack",
+   "sha256": "d7383af01c21750d0c7be68598bb2ba641fdd7b096ceaddb9ecdce9effad266f",
+   "size": 3232
   },
   "ladder": {
-   "file": "parts/ladder-384e6875c1.pack",
-   "sha256": "384e6875c1d5f62f89b0d37e81aaeaf96ff58fa588d6c60d63aa8bb2b5c939eb",
-   "size": 3766
+   "file": "parts/ladder-8e76425f8d.pack",
+   "sha256": "8e76425f8d7185e5040c0f61f58f742046b64e4c9607c93eb700b400c2819818",
+   "size": 4388
   },
   "gallery": {
    "file": "parts/gallery-a2780ed9b4.pack",
@@ -209,13 +209,13 @@
    "size": 2424
   },
   "bop": {
-   "file": "parts/bop-e30603ef6c.pack",
-   "sha256": "e30603ef6c9c8118af73ff6e4c732cabe82cbd511edb9bf355ea194890926193",
-   "size": 2863
+   "file": "parts/bop-fc98bb1bf8.pack",
+   "sha256": "fc98bb1bf83083e070ce6bcc64903c55a5edeaf925e90753934564c65c635d1d",
+   "size": 2877
   },
   "beat": {
-   "file": "parts/beat-23851cd674.pack",
-   "sha256": "23851cd674113a7365d4f45c2a8026403d51fa0bc90c55ccd7bcf0f2d1f49a38",
+   "file": "parts/beat-c43c87a016.pack",
+   "sha256": "c43c87a01697a0d86e48b19c2fb88a1b83b2a7352d4f89ce5cb2519eed7f3be0",
    "size": 2763
   },
   "copycat": {
@@ -224,9 +224,9 @@
    "size": 2109
   },
   "mines": {
-   "file": "parts/mines-cb0fcb53c9.pack",
-   "sha256": "cb0fcb53c9b4d3332948599afe02e19cb90dd98bb81b4a0feb3cab74af3887e1",
-   "size": 2890
+   "file": "parts/mines-d219373af5.pack",
+   "sha256": "d219373af5ce664892372d2cebbd759b7109cec882d10e98705ee52b9b9539b7",
+   "size": 2887
   },
   "double": {
    "file": "parts/double-00785215a8.pack",
@@ -239,9 +239,9 @@
    "size": 4475
   },
   "slime": {
-   "file": "parts/slime-84e1e496ae.pack",
-   "sha256": "84e1e496ae48ee9fa81c889931ebe57a936d441c549ec695e1f1bba1136d7af8",
-   "size": 4915
+   "file": "parts/slime-71e20473b8.pack",
+   "sha256": "71e20473b852c029263c42218c10b314177f7cec8443f0c9a79b9cbb55883742",
+   "size": 4913
   },
   "four": {
    "file": "parts/four-1736edc2dd.pack",
@@ -254,9 +254,9 @@
    "size": 3414
   },
   "pipes": {
-   "file": "parts/pipes-f5287dddf2.pack",
-   "sha256": "f5287dddf2f47a1a3999884926f80a527baec50fc21ff360ebe95872b700bbb5",
-   "size": 4020
+   "file": "parts/pipes-78b1c62f4d.pack",
+   "sha256": "78b1c62f4d84ae487d45551dd1b1c7d524735013f3589098a8bfe7268bb692b0",
+   "size": 4021
   },
   "grotto": {
    "file": "parts/grotto-453c405998.pack",
@@ -264,38 +264,38 @@
    "size": 8066
   },
   "hop": {
-   "file": "parts/hop-aec440cc9c.pack",
-   "sha256": "aec440cc9c197d5b126cdca2de886a3b1466222cdba79c5f7f23b66193147a14",
-   "size": 7222
+   "file": "parts/hop-168514088a.pack",
+   "sha256": "168514088a1557bb91d5f3b2a849db8a3a794a28a91850867d0010fc51e92ecb",
+   "size": 7267
   },
   "feather": {
-   "file": "parts/feather-758154449a.pack",
-   "sha256": "758154449a21e0cce6b220c1efbfa46b5bce55165b70cb93fddae035880af7d9",
-   "size": 8292
+   "file": "parts/feather-cf03d6b688.pack",
+   "sha256": "cf03d6b6881489f36e3464652711ee79be0eb4e854b3a592514fb8e407cdb077",
+   "size": 8298
   },
   "snip": {
-   "file": "parts/snip-10c68cd0b4.pack",
-   "sha256": "10c68cd0b432dfe2c3207305447bf421016a9695830a0194e8fc9d4905a95b08",
-   "size": 9620
+   "file": "parts/snip-b76804d534.pack",
+   "sha256": "b76804d5340eccfa9ec46f4f618f69df410f043f3a693b2c4c085f8ccdba9164",
+   "size": 9576
   },
   "stack": {
-   "file": "parts/stack-8467495c12.pack",
-   "sha256": "8467495c12e81cde048a030ee495282a29cc47457b9218df1290c96c3bd51a92",
+   "file": "parts/stack-b61ff96327.pack",
+   "sha256": "b61ff9632765701e1f3d0811d79a759647e98798760e54ee4135ce19b6e71e7c",
    "size": 7965
   },
   "sheep": {
-   "file": "parts/sheep-51c38f227c.pack",
-   "sha256": "51c38f227c27f663ca3d63f8a0bdd6830fa6076c1591e88f8443a5c8476eaa0e",
-   "size": 8760
+   "file": "parts/sheep-e9d871d416.pack",
+   "sha256": "e9d871d41631cb2143324b6444d5401e650fd69b1d5db0bf4a75ee3868d8f15c",
+   "size": 8786
   },
   "drill": {
-   "file": "parts/drill-788fb3d90c.pack",
-   "sha256": "788fb3d90c5fecc371a1164bea6e8d6d909faca0f3039a5491003306b9885d18",
-   "size": 14179
+   "file": "parts/drill-b99677ab32.pack",
+   "sha256": "b99677ab32091da1436436719e5ca79f3d76fd80422de264fd34f8bb9af5b298",
+   "size": 14157
   },
   "pop": {
-   "file": "parts/pop-a32fdfdaeb.pack",
-   "sha256": "a32fdfdaeb50b857bb241be1ed4ed6134f1e788b98ede5c43f95806d473b191d",
+   "file": "parts/pop-308a0793bc.pack",
+   "sha256": "308a0793bccca0b71e61495d28e050459f695a385b1e04639be673853a75e20f",
    "size": 10907
   },
   "paper": {
@@ -304,9 +304,9 @@
    "size": 14008
   },
   "roly": {
-   "file": "parts/roly-c422a39b77.pack",
-   "sha256": "c422a39b77935e55adaf51a033c72849b878cfaf05cca213c7665efc68c595bf",
-   "size": 10714
+   "file": "parts/roly-d078eb7319.pack",
+   "sha256": "d078eb7319b4dcd47f60d73063d8137a044d52b2665fc1271207326433809cb4",
+   "size": 10747
   },
   "sports": {
    "file": "parts/sports-6946307a0f.pack",

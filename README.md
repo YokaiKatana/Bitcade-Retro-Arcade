@@ -1,6 +1,6 @@
 # Bitcade Retro Arcade
 
-Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Fifty-one games, one wall of televisions, no quarters needed.
+Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linux. Sixty-one games, one wall of televisions, no quarters needed.
 
 ![The television wall](docs/wall.png)
 
@@ -8,26 +8,26 @@ Hosted by Bit the frog: a little arcade of 8-bit and 16-bit pixel games for Linu
 
 | 8-bit | 16-bit |
 | --- | --- |
-| Robo Dash | Pixel Kart Run (track builder and racer) |
-| Dust Up | Nebula Run |
-| Jelly Invasion | Block Drop (original, attack and puzzle) |
-| Mind the Duck | Cable Snake |
+| Bit Dash | Super Bit Kart (track builder and racer) |
+| Jelly Maze | Nebula Run |
+| Jellies from Space | Block Drop (original, attack and puzzle) |
+| Hop It! | Cable Snake |
 | | Brick Buster |
 | | Rock Drift |
-| | Puddle Jumper |
+| | Bit Bros |
 | | Sunset Sprint |
-| | Bubble Bother |
-| Rocket Rover | Tin Can Tanks |
-| Bramble Jungle (find four stones and escape the beast) | |
-| Bramble Hall (a haunted house with three heroes) | Bomb Buddies (battles, teams and an adventure) |
-| Moon Frog (climbing puzzles seen from the corner) | |
+| | Bubble Blaster |
+| Jet Set Bit | Tin Can Tanks |
+| Beast of Bramble (find four stones and escape the beast) | |
+| Bats in the Attic (a haunted house with three heroes) | Bomb Buddies (battles, teams and an adventure) |
+| Frog Knight (climbing puzzles seen from the corner) | |
 
 The rest are in as early demos, marked DEMO on the screen:
 
-- **Action:** Pinball Panic, Mole Patrol, Dungeon Hopper, Tower Toys, Bat and Ball, Soft Landing, Chopper Rescue, Umbrella Town, Garden Bugs, Light Trails, Skyscraper, Downhill Bit, Ladder Larks, Tin Can Alley, Hill Blasters, Egg Panic, Bop the Mole, Beat Street
-- **Quieter:** Fishing Frenzy, Crate Mate, Pixel Golf, Copy Frog, Mind Your Step, Double Up, Gem Jam, Slime Stack, Four in a Row, Flip Side, Leaky Pipes
+- **Action:** Pinball Panic, Dig It!, Dungeon Hopper, Toy Tower Defence, Ping Pong, Moon Lander, Get to the Chopper, Meteor Shower, Wriggler, Neon Riders, Skyscraper, Slippery Slope, King Kaiju, Tin Can Alley, Hill Blasters, Egg Panic, Mallet Time, Gem Grotto, Deep Trouble, Cube Hopper, Flap Attack, Burger Stack, Ducknapped!, Deep Dig, Fly the Coop, Bubble Trouble, Paper Round, Downhill Panic, Sports Day, Dance Frog Dance
+- **Quieter:** Gone Fishing, Box Clever, Pixel Golf, Copy Frog, Mine Field, Double Up, Gem Jam, Gloop Drop, Four in a Row, Flip Side, Cut It Out, Go with the Flow
 
-Some of them, and Rocket Rover, take 2 or more players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.
+Some of them, and Jet Set Bit, take 2 or more players. Game pads go to the first players, then the arrow keys with Enter, then WASD with Space.
 
 Move along the wall and the television you are on starts playing. The tabs along the top show just some of them:
 keepers, 8-bit, 16-bit, 2 or more players, or demos. C marks a game KEEP, CHANGE or BIN, and
@@ -53,7 +53,7 @@ they are plugged in, the button names on screen follow whichever you last used, 
 ## Settings for each game
 
 Choose **Game settings** on a title screen or the pause menu. Depending on the game there is speed, lives, starting level,
-time limit, auto fire and a few of its own, such as how lively the jet pack is in Rocket Rover.
+time limit, auto fire and a few of its own, such as how lively the jet pack is in Jet Set Bit.
 
 ## Installing (Debian and friends, 64-bit)
 
@@ -65,7 +65,7 @@ To remove it: `sudo apt remove bitcade-retro-arcade`
 
 ## Picking your games
 
-A new arcade opens with five games: Nebula Run, Block Drop, Rocket Rover, Bramble Hall and Bomb Buddies. The other
+A new arcade opens with five games: Nebula Run, Block Drop, Jet Set Bit, Bats in the Attic and Bomb Buddies. The other
 televisions are switched off. Press **GET** on one and it downloads and switches on, or use **GET ALL**. Most are under 20 KB.
 To take one away: its title screen, **Game settings, Remove this game**. Its scores and settings stay.
 

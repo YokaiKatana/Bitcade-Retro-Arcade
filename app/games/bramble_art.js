@@ -1,5 +1,5 @@
 "use strict";
-// Bramble Hall: one flat Spectrum colour each, and black for the detail. No shading allowed.
+// Bats in the Attic: one flat Spectrum colour each, and black for the detail. No shading allowed.
 const BR = (() => {
   const Z = { r: "#ff4038", m: "#ff50ff", g: "#38ff38", c: "#38ffff", y: "#ffff38", b: "#5070ff", w: "#ffffff" }, K = "#000000", one = (t, c, more) => spr(t, { a: Z[c] || c, w: Z.w, k: K, ...more }), all = {}, ink = (t, c) => all[t + c] ??= one(t, c);
   // ---- Bit, in his hat

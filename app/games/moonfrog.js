@@ -1,5 +1,5 @@
 "use strict";
-// MOON FROG: rooms of blocks seen from the corner. By day Bit is a frog who jumps like a frog. At moonrise he turns into a prince, who can't jump for toffee but is strong.
+// FROG KNIGHT: rooms of blocks seen from the corner. By day Bit is a frog who jumps like a frog. At moonrise he turns into a prince, who can't jump for toffee but is strong.
 {
 const Z = BR.Z, K = BR.K, U = 12, N = 8, R0 = U * N, OX = 160, OY = 58, WALL = 38, WIDE = 8;
 // ---- the rooms. Eight rows of eight stacks, each written from the floor up: # stone, _ empty air, k crumbles, c crate, H heavy (prince only), l lift, x y sliding blocks, ^ spikes, g h guards, b bouncing ball, * moon piece, o treasure, T telescope
@@ -70,7 +70,7 @@ const SND = { jump: S1(up(220, 900, 90, 14)), pjump: S1(up(120, 330, 110, 10)), 
 const TUNE = { bits: 8, bpm: 104, root: 55, ch: [[0, 3, 7]], bass: "................", lead: ["0---3---7---6---", "8---7-3-5---2---", "0-3-7-c-b-7-3-7-", "8-7-5-3-2-------", "c---a-8-7---3---", "5-8-7-5-3---2---", "0-2-3-5-7-b-c---", "7-5-3-2-0-------"], kit: {} };
 const HALF = [2400, 2100, 1800], DAYS = [30, 20, 14], ALL = 8;
 
-game({ id: "moonfrog", name: "MOON FROG", short: "MOONFROG", bits: 8, blurb: "A FROG BY DAY. AT NIGHT, SADLY, A PRINCE", tint: ["#4848c8", "#181850", "#ffff80"], view: [40, 20], skip: 200, tune: TUNE, snd: SND,
+game({ id: "moonfrog", name: "FROG KNIGHT", short: "KNIGHT", bits: 8, blurb: "A FROG BY DAY. AT NIGHT, SADLY, A PRINCE", tint: ["#4848c8", "#181850", "#ffff80"], view: [40, 20], skip: 200, tune: TUNE, snd: SND,
   how: ["ARROWS   WALK", "BUTTON   JUMP", "X        NAP", "THE FROG JUMPS HIGH", "THE PRINCE IS STRONG", "X SLEEPS TILL HE", "CHANGES. BRING HOME", "8 BITS OF MOON"],
   make(o = {}) {
     const demo = !!o.demo, skill = Opt.val("skill", 1), half = HALF[skill], days = DAYS[skill], S = { score: 0, over: false, lives: 5, t: 0, clock: 0, form: 0, room: START, held: 0, set: 0, gone: new Set(), seen: new Set([START]), fx: new Bits(), msg: null, turn: 0 }; let side = -1; const tell = (w, c = "y", n = 120) => { S.msg = [w, Z[c], n]; };

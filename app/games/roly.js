@@ -1,5 +1,5 @@
 "use strict";
-// ROLY POLY: Bit has climbed into a hamster ball at the top of a very long hill.
+// DOWNHILL PANIC: Bit has climbed into a hamster ball at the top of a very long hill.
 {
 const CX = 9, CY = 4.5, P = { ...PX };
 // courses are laid like track, from the top down. E goes down the screen to the right, S down to the left.
@@ -29,7 +29,7 @@ function paint(C, B) {
 // a see-through ball with a frog in it
 const SHELL = bake(23, 23, q => { for (let y = 0; y < 23; y++) for (let x = 0; x < 23; x++) { const k = Math.hypot(x - 11, y - 11); if (k > 11.2) continue; rect(q, k > 10.2 ? "#181020" : k > 9 ? "#a8e8ff" : "rgba(168,232,255,.2)", x, y, 1, 1); } for (const [x, y, w, h] of [[6, 4, 5, 2], [4, 6, 2, 4], [16, 16, 2, 1], [14, 17, 2, 1]]) rect(q, "#ffffff", x, y, w, h); }), STEEL = bake(17, 17, q => { for (let y = 0; y < 17; y++) for (let x = 0; x < 17; x++) { const k = Math.hypot(x - 8, y - 8), m = Math.hypot(x - 5, y - 5); if (k > 8.3) continue; rect(q, k > 7.3 ? INK : m < 2 ? "#ffffff" : m < 5 ? "#808098" : m < 8 ? "#484860" : "#282838", x, y, 1, 1); } }), SLIME = [0, 1].map(i => spr(i ? "<> ........ ......kk ....kkll ..kkgggg .kgggwwg kgggGwkg kggggggg kGgggggg .kkkkkkk" : "<> .....kkk ....kgll ...kgggg ..kggwwg ..kgGwkg .kgggggg .kgggggg kGGggggg .kkkkkkk", P)), BUMPER = [0, 1].map(i => spr("<> ...kkkkk .kkwwwww krrrrrrr k" + (i ? "yyyyyyy" : "rrrrrrr") + " kwwwwwww krrrrrrr .kRRRRRR ..kkkkkk", P));
 const TUNE = { bpm: 118, root: 52, lv: "bell", bv: "growl", av: "glass", ch: [[0, 3, 7], [-4, 0, 3], [5, 8, 12], [-2, 2, 5]], bass: "r.....r.r...5.r.", arp: "0.1.2.1.0.1.2.1.", lead: ["7..c..e.f.e.c...", "8..c..f.e.c.8...", "5..8..c.f...c...", "a..7..5.2...7..."], kit: { k: "x.....x.x.......", s: "....c.......c...", h: "x.xxx.x.x.xxx.x.", t: "..............1." } };
-game({ id: "roly", demo: true, name: "ROLY POLY", short: "ROLY", bits: 16, blurb: "A FROG, A HAMSTER BALL, A LONG WAY DOWN", tint: ["#a878f0", "#482880", "#a8e8ff"], view: [80, 40], skip: 260, tune: TUNE,
+game({ id: "roly", demo: true, name: "DOWNHILL PANIC", short: "DOWNHILL", bits: 16, blurb: "A FROG, A HAMSTER BALL, A LONG WAY DOWN", tint: ["#a878f0", "#482880", "#a8e8ff"], view: [80, 40], skip: 260, tune: TUNE,
   snd: { roll: [["n", 400, 300, 0.05, 0.03, 0]], bonk: [[300, 160, 0.07, 0.17, 0]], wall: [[500, 400, 0.04, 0.1, 0]], boing: [[300, 900, 0.14, 0.15, 0]], smash: [["n", 7000, 2500, 0.35, 0.2, 0], [2200, 700, 0.14, 0.12, 0]], drop: [[1100, 120, 0.8, 0.13, 0]], slime: [[200, 90, 0.3, 0.2, 0]], goal: [523, 659, 784, 1047, 1319, 1568].map((f, i) => [f, 0, 0.11, 0.13, i * 0.07]), tick: [[1300, 0, 0.03, 0.11, 0]] },
   how: ["ARROWS  ROLL", "BUTTON  BRAKES ON", "", "PUSH TWO ARROWS TO GO", "STRAIGHT DOWN A PATH.", "DON'T FALL OFF, OR", "DROP TOO FAR. SPARE", "TIME CARRIES ON!"],
   make() {

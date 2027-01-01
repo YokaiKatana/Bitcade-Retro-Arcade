@@ -1,8 +1,8 @@
 {
-  "version": "1.19.0",
-  "file": "games-1.19.0.pack",
-  "sha256": "74146c8ee37c1044b1dbc4db30bc826507292fec99bef2a834b846847ddd6f7d",
-  "size": 810807,
+  "version": "1.20.0",
+  "file": "games-1.20.0.pack",
+  "sha256": "39e866dd2280277b2216f250aa9ecf1f7ca60da583076d8f3d48960dd4869bf3",
+  "size": 812974,
   "minRuntime": "1.0.0",
-  "notes": "FIVE NEW GAMES"
+  "notes": "NEW NAMES, KING KAIJU AND BITTY"
 }
